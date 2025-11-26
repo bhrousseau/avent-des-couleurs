@@ -1,0 +1,113 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé l'un des plus célèbres tableaux de Vincent van Gogh : Les Tournesols.",
+          "Cette oeuvre emblématique représente un chef-d'oeuvre de la période d'Arles.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier quelque chose de merveilleux...",
+          "Van Gogh a peint plusieurs versions de ces magnifiques Tournesols.",
+          "Sept tableaux !",
+          "Il les considérait comme un cadeau d'amitié.",
+          "N'est-ce pas touchant ?"
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, laissez-moi vous raconter...",
+          "Ces tournesols ont été créés avec tant d'amour à Arles.",
+          "Van Gogh voulait décorer la chambre de son ami Gauguin.",
+          "Imaginez sa joie à créer cette série !",
+          "C'est si beau de voir cette générosité dans l'art."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez bien ces couleurs...",
+          "Ce jaune éclatant !",
+          "Saviez-vous qu'il utilise du jaune de chrome, un pigment fragile ?",
+          "Avec le temps, certaines fleurs ont viré au vert.",
+          "Mais c'est précisément cette fragilité qui me touche.",
+          "L'art, même éternel, garde les traces du temps."
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, en 1987, une version des Tournesols a été vendue pour presque 40 millions de dollars !",
+          "Un record à l'époque.",
+          "Mais pour moi, sa vraie valeur ne se mesure pas en argent.",
+          "C'est cette lumière, cette émotion pure, que vous avez aidé à préserver."
+        ]
+      },
+      {
+        "phrases": [
+          "Ah, ce que j'adore dans cette oeuvre...",
+          "Van Gogh peignait si vite !",
+          "Avant que les fleurs ne fanent.",
+          "Il y a une urgence, une frénésie dans chaque trait.",
+          "On sent presque sa main courir sur la toile.",
+          "C'est magnifique de pouvoir assister à ce moment de création."
+        ]
+      },
+      {
+        "phrases": [
+          "Ces tournesols...",
+          "Ils me rappellent que Van Gogh cherchait toujours la lumière.",
+          "Il admirait ces fleurs qui suivent le soleil toute la journée.",
+          "N'est-ce pas poétique ?",
+          "Une métaphore de sa propre vie, de sa quête artistique.",
+          "Cela me bouleverse à chaque fois."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, j'ai le privilège de vous dire : ce tableau appartient à la période la plus féconde de Van Gogh.",
+          "À Arles, en 15 mois, il a créé plus de 200 oeuvres !",
+          "Ces Tournesols sont l'apogée de cette époque.",
+          "Pouvoir les contempler est un don précieux."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

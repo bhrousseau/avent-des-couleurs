@@ -1,0 +1,106 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé La Jeune fille à la perle de Johannes Vermeer.",
+          "Ce portrait de 1665 est souvent appelé la Joconde du Nord.",
+          "Un chef-d'oeuvre de l'âge d'or hollandais.",
+          "Bravo pour votre détermination !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret fascinant...",
+          "On ignore qui est cette jeune fille.",
+          "Ce n'est pas un portrait de commande.",
+          "C'est peut-être une de ses filles, ou une servante.",
+          "Ce mystère ajoute à la fascination.",
+          "C'est envoûtant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez cette perle...",
+          "Elle brille avec une lumière extraordinaire.",
+          "Vermeer était un maître de la technique du clair-obscur.",
+          "Il capturait la lumière comme personne.",
+          "Cette perle semble vraiment vivre et respirer.",
+          "C'est magique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Ce regard...",
+          "Il vous suit où que vous soyez.",
+          "Il y a dans ces yeux une intensité et une douceur qui bouleversent.",
+          "Vermeer a capturé un moment de vie qui semble éternel.",
+          "C'est comme si elle allait parler."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que ce tableau n'a pas de titre original ?",
+          "'La Jeune fille à la perle' a été donné bien plus tard.",
+          "Vermeer n'a laissé presque aucune trace écrite sur son oeuvre.",
+          "Ce mystère rend chaque détail encore plus précieux.",
+          "C'est fascinant !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, Vermeer était un maître oublié pendant des siècles.",
+          "Ce n'est qu'au XIXe siècle qu'on a redécouvert son génie.",
+          "Aujourd'hui, il est considéré comme l'un des plus grands.",
+          "Cette oeuvre est un témoignage de son talent absolu."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est rencontrer un moment parfait capturé pour l'éternité.",
+          "Vermeer a su transcender le temps dans ce simple portrait.",
+          "Cette jeune fille vit toujours à travers les siècles.",
+          "C'est un trésor d'une valeur inestimable."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

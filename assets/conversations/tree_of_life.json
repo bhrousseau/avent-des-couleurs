@@ -1,0 +1,104 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé L'arbre de vie de Gustav Klimt.",
+          "Cette oeuvre de 1909 fait partie d'une série pour le palais Stoclet.",
+          "Un chef-d'oeuvre de l'Art nouveau viennois.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret merveilleux...",
+          "Klimt a créé cette oeuvre pour la salle à manger du palais Stoclet à Bruxelles.",
+          "C'est une frise immense qui enveloppe le spectateur.",
+          "On se sent comme dans un jardin magique.",
+          "C'est envoûtant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez cet arbre...",
+          "Il pousse dans toutes les directions.",
+          "Ses branches s'entrelacent comme des motifs.",
+          "Klimt a créé un véritable tapis de formes et de couleurs.",
+          "Chaque détail est une oeuvre d'art.",
+          "C'est magnifique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Cet or...",
+          "Il brille comme dans une icône.",
+          "Klimt utilisait de l'or véritable pour créer cette dimension sacrée.",
+          "L'arbre devient un symbole de la vie éternelle.",
+          "C'est sublime."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Klimt s'est inspiré des mosaïques byzantines pour créer cette oeuvre ?",
+          "Il avait visité Ravenne en Italie et était fasciné par ces ors et ces motifs.",
+          "Il a adapté cet art ancien à son style moderne.",
+          "C'est génial !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, cette oeuvre fait partie d'une trilogie.",
+          "L'Arbre de vie, L'Attente, et L'Étreinte.",
+          "Ensemble, elles racontent l'histoire de la vie, de l'amour, et de la mort.",
+          "C'est un cycle complet et poétique.",
+          "C'est profond."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est entrer dans un monde de beauté et d'harmonie.",
+          "Klimt a créé un sanctuaire où la nature et l'art ne font qu'un.",
+          "Cette oeuvre est un trésor d'une richesse infinie."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

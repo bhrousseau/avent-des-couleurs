@@ -1,0 +1,104 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé Les Nymphéas de Claude Monet.",
+          "Cette série magistrale de 1914-1926 représente le jardin de Giverny.",
+          "Un chef-d'oeuvre absolu de l'impressionnisme.",
+          "Bravo pour votre détermination !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret merveilleux...",
+          "Monet a peint près de 250 tableaux de nymphéas !",
+          "Il était obsédé par ce jardin d'eau qu'il avait créé.",
+          "Chaque jour, il observait les changements de lumière.",
+          "C'est une passion qui a duré 12 ans.",
+          "C'est émouvant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ces couleurs...",
+          "Monet a capturé toutes les nuances de l'eau et des fleurs.",
+          "Le reflet du ciel, la lumière qui danse...",
+          "Il peignait ce qu'il ressentait plus que ce qu'il voyait.",
+          "C'est de l'impression à l'état pur.",
+          "C'est magnifique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Monet a créé ce jardin spécialement pour le peindre.",
+          "Il a fait creuser un étang, planter des fleurs, tout orchestrer comme une oeuvre d'art vivante.",
+          "Puis il l'a peinte sans fin.",
+          "C'est l'artiste qui devient jardinier et le jardinier qui devient artiste éternel."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Monet avait des problèmes de vue vers la fin ?",
+          "Sa cataracte lui faisait voir des couleurs différentes.",
+          "Et pourtant, il continuait à peindre.",
+          "Ces derniers nymphéas ont une intensité et une audace exceptionnelles.",
+          "C'est héroïque !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, ces nymphéas sont maintenant exposés dans des musées du monde entier.",
+          "Ils forment des séries immenses qui enveloppent le spectateur.",
+          "Monet voulait créer une expérience totale, comme si on plongeait dans son jardin.",
+          "C'est révolutionnaire !"
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler ces nymphéas c'est entrer dans l'univers intime de Monet.",
+          "C'est voir le monde à travers les yeux d'un génie qui a consacré sa vie à capturer la beauté fugitive.",
+          "Cette série est un trésor d'une valeur inestimable."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

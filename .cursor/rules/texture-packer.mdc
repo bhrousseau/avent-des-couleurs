@@ -1,0 +1,49 @@
+---
+globs: pack.json
+alwaysApply: false
+---
+Options pour pack.json (texture packer)
+
+Options générales
+pot : Oblige les dimensions à des puissances de deux (par défaut true)
+paddingX / paddingY : Nombre de pixels de séparation entre les images sur l’axe X/Y (par défaut 2)
+bleed : Gère les artefacts de pixels transparents en propageant la couleur voisine (par défaut true)
+bleedIterations : Nombre d’itérations de propagation (par défaut 2)
+edgePadding : Ajoute un demi-padding sur les bords extérieurs (par défaut true)
+duplicatePadding : Duplique les pixels de bordure dans le padding (par défaut false)
+rotation : Active la rotation pour un empaquetage plus compact (par défaut false)
+minWidth / minHeight : Tailles minimales des pages de sortie (par défaut 16)
+maxWidth / maxHeight : Tailles maximales des pages (par défaut 1024)
+square : Force des pages carrées (par défaut false)
+Traitement des images
+stripWhitespaceX/Y : Supprime le blanc sur les bords gauche/droit ou haut/bas (par défaut false)
+alphaThreshold : Seuil pour détecter le blanc à supprimer (de 0 à 255, par défaut 0)
+filterMin / filterMag : Filtres minification/magnification (Nearest, Linear, MipMap, etc.)
+wrapX / wrapY : Sets wrap pour la texture sur X/Y (ClampToEdge, Repeat)
+format : Format en mémoire de la texture (RGBA8888, etc.)
+    -RGBA8888 : 32 bits par pixel, canal alpha supporté​
+    -RGB888 : 24 bits par pixel, sans alpha​
+    -RGBA4444 : 16 bits par pixel, alpha sur 4 bits​
+    -RGB565 : 16 bits par pixel, sans alpha​
+    -Alpha : Seulement un canal alpha, utile pour des masques​
+outputFormat : Format du fichier image exporté (png ou jpg, par défaut png)
+jpegQuality : Qualité Jpeg (si jpg choisi, de 0 à 1, par défaut 0.9)
+alias : Les images identiques ne sont empaquetées qu’une fois (par défaut true)
+ignoreBlankImages : Ignore les images totalement vides (par défaut true)
+premultiplyAlpha : Multiplie RGB par alpha (par défaut false)
+fast : Optimise la rapidité d’empaquetage au détriment du compactage (par défaut false)
+debug : Ajoute un overlay visuel des bordures dans la texture (par défaut false)
+Gestion des chemins et sorties
+combineSubdirectories : Fusionne les sous-dossiers pour l’atlas (par défaut false)
+flattenPaths : Enlève les préfixes de dossier dans les noms d’images (par défaut false)
+useIndexes : Garde ou non les suffixes d’index d’image (par défaut true)
+limitMemory : Utilise moins de mémoire au prix d’une double lecture des images (par défaut true)
+grid : Range les images dans une grille (par défaut false)
+scale : Permet de générer plusieurs échelles (par défaut )​
+
+scaleSuffix : Suffixe des fichiers pour chaque échelle
+
+scaleResampling : Type d’interpolation pour les échelles (nearest, bilinear, bicubic)
+atlasExtension : Extension du fichier atlas (par défaut .atlas)
+prettyPrint : Sortie atlas “propre” (par défaut true)
+legacyOutput : Sortie format ancien pour compatibilité (par défaut true)

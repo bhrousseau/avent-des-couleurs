@@ -1,0 +1,104 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé Vertumne de Giuseppe Arcimboldo.",
+          "Cette oeuvre de 1590 représente l'empereur Rodolphe II sous forme de fruits et légumes.",
+          "Un chef-d'oeuvre de l'art maniériste.",
+          "Bravo pour votre détermination !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret fascinant...",
+          "Arcimboldo était un peintre de cour très apprécié.",
+          "Il créait ces portraits composés pour amuser et émerveiller.",
+          "Mais derrière l'amusement, il y a une vraie maîtrise artistique.",
+          "C'est remarquable."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ces fruits...",
+          "Chaque pomme, chaque raisin, chaque légume est placé avec une précision extraordinaire.",
+          "Ils forment ensemble un visage reconnaissable.",
+          "C'est un tour de force technique et artistique.",
+          "C'est génial !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Vertumne était le dieu romain des saisons.",
+          "Arcimboldo suggère que l'empereur est comme un dieu qui contrôle la nature.",
+          "C'est une métaphore de pouvoir et d'abondance.",
+          "C'est intelligent."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Arcimboldo a créé toute une série de ces portraits ?",
+          "Les Quatre Saisons, Les Éléments...",
+          "Chaque oeuvre est unique et surprenante.",
+          "Il a inventé un genre artistique totalement nouveau.",
+          "C'est révolutionnaire !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, ces portraits ont été oubliés pendant des siècles.",
+          "On les considérait comme de simples curiosités.",
+          "Mais aujourd'hui, on reconnaît leur génie.",
+          "Arcimboldo était un précurseur du surréalisme.",
+          "C'est fascinant !"
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est découvrir l'ingéniosité d'un artiste visionnaire.",
+          "Arcimboldo a créé quelque chose d'absolument unique dans l'histoire de l'art.",
+          "Cette oeuvre est un trésor de créativité et d'humour.",
+          "C'est précieux."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

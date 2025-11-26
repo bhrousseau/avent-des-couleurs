@@ -1,0 +1,657 @@
+
+monalisa.png
+size: 4096, 4096
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+default/monalisa_00001_
+  rotate: false
+  xy: 1, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00002_
+  rotate: false
+  xy: 1, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00003_
+  rotate: false
+  xy: 283, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00004_
+  rotate: false
+  xy: 1, 2557
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00005_
+  rotate: false
+  xy: 283, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00006_
+  rotate: false
+  xy: 565, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00007_
+  rotate: false
+  xy: 1, 2131
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00008_
+  rotate: false
+  xy: 283, 2557
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00009_
+  rotate: false
+  xy: 565, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00010_
+  rotate: false
+  xy: 847, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00011_
+  rotate: false
+  xy: 1, 1705
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00012_
+  rotate: false
+  xy: 283, 2131
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00013_
+  rotate: false
+  xy: 565, 2557
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00014_
+  rotate: false
+  xy: 847, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00015_
+  rotate: false
+  xy: 1129, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00016_
+  rotate: false
+  xy: 1, 1279
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00017_
+  rotate: false
+  xy: 283, 1705
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00018_
+  rotate: false
+  xy: 565, 2131
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00019_
+  rotate: false
+  xy: 847, 2557
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00020_
+  rotate: false
+  xy: 1129, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00021_
+  rotate: false
+  xy: 1411, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00022_
+  rotate: false
+  xy: 1, 853
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00023_
+  rotate: false
+  xy: 283, 1279
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00024_
+  rotate: false
+  xy: 565, 1705
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00025_
+  rotate: false
+  xy: 847, 2131
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00026_
+  rotate: false
+  xy: 1129, 2557
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00027_
+  rotate: false
+  xy: 1411, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00028_
+  rotate: false
+  xy: 1693, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00029_
+  rotate: false
+  xy: 1, 427
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00030_
+  rotate: false
+  xy: 283, 853
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00031_
+  rotate: false
+  xy: 565, 1279
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00032_
+  rotate: false
+  xy: 847, 1705
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00033_
+  rotate: false
+  xy: 1129, 2131
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00034_
+  rotate: false
+  xy: 1411, 2557
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00035_
+  rotate: false
+  xy: 1693, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00036_
+  rotate: false
+  xy: 1975, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00037_
+  rotate: false
+  xy: 1, 1
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00038_
+  rotate: false
+  xy: 283, 427
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00039_
+  rotate: false
+  xy: 565, 853
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00040_
+  rotate: false
+  xy: 847, 1279
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00041_
+  rotate: false
+  xy: 1129, 1705
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00042_
+  rotate: false
+  xy: 1411, 2131
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00043_
+  rotate: false
+  xy: 1693, 2557
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00044_
+  rotate: false
+  xy: 1975, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00045_
+  rotate: false
+  xy: 2257, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00046_
+  rotate: false
+  xy: 283, 1
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00047_
+  rotate: false
+  xy: 565, 427
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00048_
+  rotate: false
+  xy: 847, 853
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00049_
+  rotate: false
+  xy: 1129, 1279
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00050_
+  rotate: false
+  xy: 1411, 1705
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00051_
+  rotate: false
+  xy: 1693, 2131
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00052_
+  rotate: false
+  xy: 1975, 2557
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00053_
+  rotate: false
+  xy: 2257, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00054_
+  rotate: false
+  xy: 2539, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00055_
+  rotate: false
+  xy: 565, 1
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00056_
+  rotate: false
+  xy: 847, 427
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00057_
+  rotate: false
+  xy: 1129, 853
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00058_
+  rotate: false
+  xy: 1411, 1279
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00059_
+  rotate: false
+  xy: 1693, 1705
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00060_
+  rotate: false
+  xy: 1975, 2131
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00061_
+  rotate: false
+  xy: 2257, 2557
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00062_
+  rotate: false
+  xy: 2539, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00063_
+  rotate: false
+  xy: 2821, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00064_
+  rotate: false
+  xy: 847, 1
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00065_
+  rotate: false
+  xy: 1129, 427
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00066_
+  rotate: false
+  xy: 1411, 853
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00067_
+  rotate: false
+  xy: 1693, 1279
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00068_
+  rotate: false
+  xy: 1975, 1705
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00069_
+  rotate: false
+  xy: 2257, 2131
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00070_
+  rotate: false
+  xy: 2539, 2557
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00071_
+  rotate: false
+  xy: 2821, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00072_
+  rotate: false
+  xy: 3103, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00073_
+  rotate: false
+  xy: 1129, 1
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00074_
+  rotate: false
+  xy: 1411, 427
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00075_
+  rotate: false
+  xy: 1693, 853
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00076_
+  rotate: false
+  xy: 1975, 1279
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00077_
+  rotate: false
+  xy: 2257, 1705
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00078_
+  rotate: false
+  xy: 2539, 2131
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00079_
+  rotate: false
+  xy: 2821, 2557
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00080_
+  rotate: false
+  xy: 3103, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00081_
+  rotate: false
+  xy: 3385, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00082_
+  rotate: false
+  xy: 1411, 1
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00083_
+  rotate: false
+  xy: 1693, 427
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00084_
+  rotate: false
+  xy: 1975, 853
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00085_
+  rotate: false
+  xy: 2257, 1279
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00086_
+  rotate: false
+  xy: 2539, 1705
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00087_
+  rotate: false
+  xy: 2821, 2131
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00088_
+  rotate: false
+  xy: 3103, 2557
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00089_
+  rotate: false
+  xy: 3385, 2983
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00090_
+  rotate: false
+  xy: 3667, 3409
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00091_
+  rotate: false
+  xy: 1693, 1
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00092_
+  rotate: false
+  xy: 1975, 427
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1
+default/monalisa_00093_
+  rotate: false
+  xy: 2257, 853
+  size: 280, 424
+  orig: 280, 424
+  offset: 0, 0
+  index: -1

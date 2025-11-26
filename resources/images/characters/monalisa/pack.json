@@ -1,0 +1,19 @@
+{
+  "maxWidth": 4096,
+  "maxHeight": 4096,
+  "paddingX": 2,
+  "paddingY": 2,
+  "duplicatePadding": true,
+  "edgePadding": true,
+  "stripWhitespaceX": true,
+  "stripWhitespaceY": true,
+  "rotation": false,
+  "fast": false,
+  "combineSubdirectories": true,
+  "flattenPaths": false,
+  "format": "RGBA8888",
+  "outputFormat": "png",
+  "alias": true,
+  "scale": [0.5]
+}
+

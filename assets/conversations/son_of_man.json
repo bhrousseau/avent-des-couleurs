@@ -1,0 +1,107 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé Le fils de l'homme de René Magritte.",
+          "Cette oeuvre de 1964 est l'un des tableaux surréalistes les plus célèbres.",
+          "Un homme en costume avec une pomme devant le visage.",
+          "Bravo pour votre détermination !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret fascinant...",
+          "Ce tableau est un autoportrait de Magritte.",
+          "L'homme en costume c'est lui.",
+          "Il se représente comme un bourgeois anonyme.",
+          "Mais cette pomme...",
+          "elle cache un mystère.",
+          "C'est envoûtant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez cette pomme...",
+          "Elle masque le visage, mais pas complètement.",
+          "On devine les yeux qui regardent.",
+          "Magritte joue avec le visible et l'invisible.",
+          "C'est sa façon de questionner notre perception.",
+          "C'est philosophique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Magritte disait :",
+          "'Tout ce qu'on voit cache autre chose.' Ce tableau illustre parfaitement cette pensée.",
+          "Derrière l'apparence ordinaire, se cache un mystère.",
+          "C'est toute la poésie du surréalisme.",
+          "C'est magnifique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Magritte a créé ce tableau en 1964, vers la fin de sa vie ?",
+          "C'est comme un testament artistique.",
+          "Il résume toute sa pensée sur l'art et la réalité.",
+          "Cette oeuvre est l'aboutissement de toute une recherche."
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, ce tableau a influencé la culture populaire.",
+          "On le retrouve dans des films, des publicités, partout.",
+          "Magritte a créé une image qui parle à tous.",
+          "C'est universel.",
+          "C'est génial !"
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est entrer dans l'univers surréaliste de Magritte.",
+          "Chaque élément est porteur de sens et de mystère.",
+          "Cette oeuvre nous invite à questionner notre vision du monde.",
+          "C'est un trésor de philosophie visuelle."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé La Yole de Pierre-Auguste Renoir.",
+          "Cette oeuvre de 1875 est un chef-d'oeuvre de l'impressionnisme.",
+          "Une scène de loisir au bord de l'eau.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret charmant...",
+          "Renoir adorait peindre les scènes de la vie moderne.",
+          "Ces moments de loisir et de détente lui inspiraient toute sa joie de vivre.",
+          "Cette yole flottant sur l'eau respire le bonheur.",
+          "C'est touchant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ces couleurs...",
+          "Elles dansent sur la toile.",
+          "Renoir capturait la lumière qui vibre sur l'eau.",
+          "Ces reflets, ces ombres...",
+          "Tout semble vivre et bouger.",
+          "C'est magique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Cette atmosphère si paisible...",
+          "On sent la douceur d'un après-midi d'été.",
+          "Renoir peignait la joie de vivre, le plaisir simple d'être là.",
+          "Cette oeuvre est un hymne au bonheur.",
+          "C'est magnifique."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Renoir était l'un des fondateurs de l'impressionnisme ?",
+          "Avec Monet, Sisley, Pissarro...",
+          "Ils ont révolutionné l'art de leur époque.",
+          "Cette oeuvre fait partie de cette grande aventure.",
+          "C'est historique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, Renoir peignait rapidement, en plein air.",
+          "Il capturait l'instant fugace, la lumière changeante.",
+          "Cette spontanéité donne à l'oeuvre toute sa fraîcheur.",
+          "On sent l'artiste au travail.",
+          "C'est vivant !"
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est entrer dans un moment de grâce et de beauté.",
+          "Renoir nous offre un instant de bonheur pur.",
+          "Cette oeuvre est un trésor de joie et de lumière.",
+          "C'est précieux."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

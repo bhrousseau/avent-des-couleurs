@@ -1,0 +1,60 @@
+    "guernica": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Pablo Picasso",
+      "alternatives": ["Picasso", "Guernica", "Pablo Ruiz Picasso", "P. Picasso", "Pablo Ruiz y Picasso", "Picasso Pablo", "Picasso Pablo Ruiz"]
+    },
+    "the_false_mirror": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "René Magritte",
+      "alternatives": ["Magritte", "Le Faux Miroir", "The False Mirror", "R. Magritte", "René François Ghislain Magritte", "Magritte René"]
+    },
+    "composition_viii": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Wassily Kandinsky",
+      "alternatives": ["Kandinsky", "Composition VIII", "Vassily Kandinsky", "W. Kandinsky", "Vasily Kandinsky", "Composition 8", "Kandinsky Wassily", "Kandinsky Vassily", "Kandinsky Vasily"]
+    }, 
+    "broadway": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Piet Mondrian",
+      "alternatives": ["Mondrian", "Broadway Boogie-Woogie", "Piet Cornelis Mondrian", "P. Mondrian", "Boogie-Woogie", "Mondrian Piet", "Mondrian Piet Cornelis"]
+    },
+    "blue_fiddler": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Marc Chagall",
+      "alternatives": ["Chagall", "Le Violoniste bleu", "Blue Fiddler", "M. Chagall", "Marc Zakharovich Chagall", "Le Violoniste", "Chagall Marc"]
+    },
+    "three_musicians": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Pablo Picasso",
+      "alternatives": ["Picasso", "Les Trois Musiciens", "Three Musicians", "Pablo Ruiz Picasso", "P. Picasso", "Pablo Ruiz y Picasso", "Picasso Pablo", "Picasso Pablo Ruiz"]
+    },
+    "i_and_village": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Marc Chagall",
+      "alternatives": ["Chagall", "Moi et le Village", "I and the Village", "M. Chagall", "Marc Zakharovich Chagall", "Chagall Marc"]
+    },
+    "sea_of_ice": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Caspar David Friedrich",
+      "alternatives": ["Friedrich", "La Mer de glace", "Sea of Ice", "C. D. Friedrich", "C. Friedrich", "Das Eismeer", "Friedrich Caspar", "Friedrich Caspar David"]
+    },
+    "ancient_of_days": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "William Blake",
+      "alternatives": ["Blake", "L'Ancien des Jours", "Ancient of Days", "W. Blake", "Blake William"]
+    },
+    "composition_vii": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Wassily Kandinsky",
+      "alternatives": ["Kandinsky", "Composition VII", "Composition 7", "Vassily Kandinsky", "W. Kandinsky", "Vasily Kandinsky", "Kandinsky Wassily"]
+    },
+    "grey_tree": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Piet Mondrian",
+      "alternatives": ["Mondrian", "L'Arbre gris", "Grey Tree", "Arbre argenté", "P. Mondrian", "Piet Cornelis Mondrian", "Mondrian Piet"]
+    },
+    "new_york_city_i": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Piet Mondrian",
+      "alternatives": ["Mondrian", "New York City 1", "P. Mondrian", "Piet Cornelis Mondrian", "Mondrian Piet", "New York City I"]
+    },    

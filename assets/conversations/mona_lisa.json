@@ -1,0 +1,108 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé La Joconde de Léonard de Vinci.",
+          "Ce portrait de 1503-1519 est sans doute le tableau le plus célèbre du monde entier.",
+          "Le sourire énigmatique qui fascine depuis des siècles.",
+          "Bravo pour votre détermination !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret fascinant...",
+          "Ce sourire...",
+          "Léonard a utilisé une technique révolutionnaire :",
+          "le sfumato.",
+          "Il estompe les contours pour créer cette douceur et ce mystère.",
+          "Cette technique a changé l'art pour toujours.",
+          "N'est-ce pas extraordinaire ?"
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ce regard...",
+          "Il vous suit où que vous soyez.",
+          "Léonard a créé cette illusion grâce à son génie des proportions.",
+          "Chaque détail est calculé pour créer cette magie.",
+          "C'est technique et poétique à la fois.",
+          "C'est génial !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Ce tableau a été volé en 1911 !",
+          "Il a disparu pendant deux ans.",
+          "Tout Paris était en deuil.",
+          "Quand il a été retrouvé, c'est devenu une icône mondiale.",
+          "Cette histoire ajoute au mystère de l'oeuvre."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Léonard a gardé ce tableau avec lui jusqu'à la fin de sa vie ?",
+          "Il ne l'a jamais livré à son commanditaire.",
+          "Il continuait à le retoucher, à le perfectionner.",
+          "Pour lui, c'était une oeuvre jamais vraiment terminée.",
+          "C'est touchant."
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, on ignore encore qui est vraiment cette femme.",
+          "Certains disent que c'est Mona Lisa, d'autres pensent que c'est un autoportrait féminisé.",
+          "Ce mystère ajoute à la fascination.",
+          "Chaque génération se pose la même question.",
+          "C'est éternel !"
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est rencontrer l'un des plus grands génies de l'humanité.",
+          "Léonard a concentré tout son savoir dans ce portrait.",
+          "C'est plus qu'un tableau, c'est une oeuvre qui transcende le temps.",
+          "C'est un privilège immense de pouvoir l'admirer aujourd'hui."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

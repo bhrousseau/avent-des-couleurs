@@ -1,0 +1,573 @@
+
+marie.png
+size: 4096, 2048
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+default/marie_00001_
+  rotate: false
+  xy: 1, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00002_
+  rotate: false
+  xy: 1, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00003_
+  rotate: false
+  xy: 251, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00004_
+  rotate: false
+  xy: 1, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00005_
+  rotate: false
+  xy: 251, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00006_
+  rotate: false
+  xy: 501, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00007_
+  rotate: false
+  xy: 1, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00008_
+  rotate: false
+  xy: 251, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00009_
+  rotate: false
+  xy: 501, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00010_
+  rotate: false
+  xy: 751, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00011_
+  rotate: false
+  xy: 1, 315
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00012_
+  rotate: false
+  xy: 251, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00013_
+  rotate: false
+  xy: 501, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00014_
+  rotate: false
+  xy: 751, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00015_
+  rotate: false
+  xy: 1001, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00016_
+  rotate: false
+  xy: 1, 1
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00017_
+  rotate: false
+  xy: 251, 315
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00018_
+  rotate: false
+  xy: 501, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00019_
+  rotate: false
+  xy: 751, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00020_
+  rotate: false
+  xy: 1001, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00021_
+  rotate: false
+  xy: 1251, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00022_
+  rotate: false
+  xy: 251, 1
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00023_
+  rotate: false
+  xy: 501, 315
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00024_
+  rotate: false
+  xy: 751, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00025_
+  rotate: false
+  xy: 1001, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00026_
+  rotate: false
+  xy: 1251, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00027_
+  rotate: false
+  xy: 1501, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00028_
+  rotate: false
+  xy: 501, 1
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00029_
+  rotate: false
+  xy: 751, 315
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00030_
+  rotate: false
+  xy: 1001, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00031_
+  rotate: false
+  xy: 1251, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00032_
+  rotate: false
+  xy: 1501, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00033_
+  rotate: false
+  xy: 1751, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00034_
+  rotate: false
+  xy: 751, 1
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00035_
+  rotate: false
+  xy: 1001, 315
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00036_
+  rotate: false
+  xy: 1251, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00037_
+  rotate: false
+  xy: 1501, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00038_
+  rotate: false
+  xy: 1751, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00039_
+  rotate: false
+  xy: 2001, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00040_
+  rotate: false
+  xy: 1001, 1
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00041_
+  rotate: false
+  xy: 1251, 315
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00042_
+  rotate: false
+  xy: 1501, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00043_
+  rotate: false
+  xy: 1751, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00044_
+  rotate: false
+  xy: 2001, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00045_
+  rotate: false
+  xy: 2251, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00046_
+  rotate: false
+  xy: 1251, 1
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00047_
+  rotate: false
+  xy: 1501, 315
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00048_
+  rotate: false
+  xy: 1751, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00049_
+  rotate: false
+  xy: 2001, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00050_
+  rotate: false
+  xy: 2251, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00051_
+  rotate: false
+  xy: 2501, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00052_
+  rotate: false
+  xy: 1501, 1
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00053_
+  rotate: false
+  xy: 1751, 315
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00054_
+  rotate: false
+  xy: 2001, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00055_
+  rotate: false
+  xy: 2251, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00056_
+  rotate: false
+  xy: 2501, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00057_
+  rotate: false
+  xy: 2751, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00058_
+  rotate: false
+  xy: 1751, 1
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00059_
+  rotate: false
+  xy: 2001, 315
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00060_
+  rotate: false
+  xy: 2251, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00061_
+  rotate: false
+  xy: 2501, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00062_
+  rotate: false
+  xy: 2751, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00063_
+  rotate: false
+  xy: 3001, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00064_
+  rotate: false
+  xy: 2001, 1
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00065_
+  rotate: false
+  xy: 2251, 315
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00066_
+  rotate: false
+  xy: 2501, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00067_
+  rotate: false
+  xy: 2751, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00068_
+  rotate: false
+  xy: 3001, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00069_
+  rotate: false
+  xy: 3251, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00070_
+  rotate: false
+  xy: 2251, 1
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00071_
+  rotate: false
+  xy: 2501, 315
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00072_
+  rotate: false
+  xy: 2751, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00073_
+  rotate: false
+  xy: 3001, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00074_
+  rotate: false
+  xy: 3251, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00075_
+  rotate: false
+  xy: 3501, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00076_
+  rotate: false
+  xy: 2501, 1
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00077_
+  rotate: false
+  xy: 2751, 315
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00078_
+  rotate: false
+  xy: 3001, 629
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00079_
+  rotate: false
+  xy: 3251, 943
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00080_
+  rotate: false
+  xy: 3501, 1257
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1
+default/marie_00081_
+  rotate: false
+  xy: 3751, 1571
+  size: 248, 312
+  orig: 248, 312
+  offset: 0, 0
+  index: -1

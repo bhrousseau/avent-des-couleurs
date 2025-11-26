@@ -1,0 +1,106 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé Chiffres et constellations de Joan Miró.",
+          "Cette oeuvre de 1941 est un chef-d'oeuvre de l'art surréaliste.",
+          "Un univers poétique fait de symboles et de rêves.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret merveilleux...",
+          "Miró a créé cette oeuvre pendant la Seconde Guerre mondiale.",
+          "Alors que l'Europe sombrait dans la violence, il créait ce monde de poésie et de rêve.",
+          "C'est un acte de résistance par la beauté.",
+          "C'est touchant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ces formes...",
+          "Elles semblent venir d'un autre monde.",
+          "Miró puisait dans son inconscient, dans ses rêves.",
+          "Ces chiffres, ces étoiles, ces lignes...",
+          "Tout est porteur de sens caché.",
+          "C'est comme déchiffrer un poème visuel.",
+          "C'est fascinant !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Miró disait qu'il voulait 'assassiner la peinture'.",
+          "Il voulait détruire les conventions pour créer quelque chose de nouveau.",
+          "Cette oeuvre est une libération totale.",
+          "Plus de règles, juste la poésie pure.",
+          "C'est audacieux !"
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Miró utilisait des couleurs vives et contrastées ?",
+          "Le bleu, le rouge, le jaune...",
+          "Ces couleurs réveillent l'âme et l'imagination.",
+          "Chaque teinte a sa signification.",
+          "C'est un langage de l'émotion pure.",
+          "C'est magnifique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, cette oeuvre fait partie d'une série que Miró a créée.",
+          "Chaque tableau est comme une fenêtre sur son univers intérieur.",
+          "Ces chiffres et constellations sont des symboles qui parlent directement à notre âme.",
+          "C'est universel."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est entrer dans l'univers magique de Miró.",
+          "On y découvre un monde où tout est possible, où la poésie triomphe sur la réalité.",
+          "Cette oeuvre est un trésor d'imagination et de beauté."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé Le Baiser de Gustav Klimt.",
+          "Cette oeuvre de 1907-1908 est l'une des plus célèbres de l'Art nouveau.",
+          "Un hymne à l'amour et à la beauté.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret merveilleux...",
+          "Klimt a créé cette oeuvre durant sa période dorée.",
+          "Il utilisait de l'or véritable en feuilles sur la toile.",
+          "Cette technique donne à l'oeuvre une dimension sacrée.",
+          "C'est comme un icône de l'amour éternel.",
+          "N'est-ce pas magnifique ?"
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ces motifs...",
+          "Klimt a créé un véritable tapis de motifs décoratifs.",
+          "Ces spirales, ces fleurs, ces formes géométriques...",
+          "Ils entourent les amants comme une protection.",
+          "C'est l'Art nouveau dans toute sa splendeur.",
+          "Quelle richesse visuelle !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce tableau me bouleverse car il représente l'amour absolu.",
+          "Ces deux êtres semblent fusionner dans un même élan.",
+          "Klimt a capturé ce moment parfait où deux âmes ne font plus qu'une.",
+          "C'est universel et intemporel."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Klimt a créé plusieurs versions de ce thème ?",
+          "Il était obsédé par la représentation de l'amour et de la passion.",
+          "Cette version est la plus aboutie.",
+          "On y sent toute la maturité de son art.",
+          "C'est sublime."
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, cette oeuvre fait partie d'une série sur l'amour que Klimt a créée.",
+          "Il explorait les différentes facettes de la relation amoureuse.",
+          "Ce Baiser en est le sommet.",
+          "Il résume toute la beauté et la complexité de l'amour.",
+          "C'est poétique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est entrer dans un monde de beauté et d'harmonie.",
+          "Klimt a créé un sanctuaire de l'amour sur cette toile.",
+          "Chaque regard révèle un nouveau détail.",
+          "C'est un trésor d'une richesse infinie."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

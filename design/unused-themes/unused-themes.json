@@ -1,0 +1,282 @@
+    {
+      "name": "ancient_of_days",
+      "title": "L'Ancien des Jours",
+      "artist": "William Blake",
+      "year": 1794,
+      "description": "L'Ancien des Jours est une gravure de William Blake, réalisée en 1794. Elle représente Dieu mesurant l'univers avec un compas.",
+      "images": {
+        "full": "images/paintings/full/ancient_of_days.jpg",
+        "icon": "images/paintings/icon/ancient_of_days.png"
+      },
+      "conversation": "conversations/ancient_of_days.json",
+      "crop": {
+        "square": {
+          "x": 114,
+          "y": 516,
+          "width": 1983,
+          "height": 1983,
+          "matchPercentage": 0.9993
+        }
+      }
+    },
+    {
+      "name": "blue_fiddler",
+      "title": "Le violoniste bleu",
+      "artist": "Marc Chagall",
+      "year": 1947,
+      "description": "Le violoniste bleu est une oeuvre emblématique de Marc Chagall, représentant un musicien jouant du violon dans un style expressionniste caractéristique de l'artiste, avec une dominante de couleur bleue évoquant l'atmosphère mystique et onirique.",
+      "images": {
+        "full": "images/paintings/full/blue_fiddler.jpg",
+        "icon": "images/paintings/icon/blue_fiddler.png"
+      },
+      "conversation": "conversations/blue_fiddler.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 0,
+          "width": 2420,
+          "height": 2420,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "broadway",
+      "title": "Broadway Boogie Woogie",
+      "artist": "Piet Mondrian",
+      "year": 1943,
+      "description": "Broadway Boogie Woogie est une peinture de Piet Mondrian, réalisée en 1943. Elle représente une vue abstraite de Manhattan.",
+      "images": {
+        "full": "images/paintings/full/broadway.jpg",
+        "icon": "images/paintings/icon/broadway.png"
+      },
+      "conversation": "conversations/broadway.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 2,
+          "width": 4104,
+          "height": 4104,
+          "matchPercentage": 0.9863
+        }
+      }
+    },
+   
+    {
+      "name": "city",
+      "title": "La ville",
+      "artist": "Fernand Léger",
+      "year": 1919,
+      "description": "La ville est une peinture de Fernand Léger, réalisée en 1919. Elle représente une vue urbaine abstraite.",
+      "images": {
+        "full": "images/paintings/full/the_city.jpg",
+        "icon": "images/paintings/icon/the_city.png"
+      },
+      "conversation": "conversations/city.json",
+      "crop": {
+        "square": {
+          "x": 183,
+          "y": 0,
+          "width": 1238,
+          "height": 1238,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    
+    {
+      "name": "composition_vii",
+      "title": "Composition VII",
+      "artist": "Wassily Kandinsky",
+      "year": 1913,
+      "description": "Composition VII est une peinture abstraite de Wassily Kandinsky, réalisée en 1913. Considérée comme l'une de ses oeuvres les plus importantes, elle représente l'apogée de sa période avant-guerre avec une explosion de couleurs et de formes géométriques.",
+      "images": {
+        "full": "images/paintings/full/composition_vii.jpg",
+        "icon": "images/paintings/icon/composition_vii.png"
+      },
+      "conversation": "conversations/composition_vii.json",
+      "crop": {
+        "square": {
+          "x": 240,
+          "y": 0,
+          "width": 1204,
+          "height": 1204,
+          "matchPercentage": 0.9998
+        }
+      }
+    },
+    {
+      "name": "composition_viii",
+      "title": "Composition VIII",
+      "artist": "Wassily Kandinsky",
+      "year": 1923,
+      "description": "Composition VIII est une peinture de Wassily Kandinsky, réalisée en 1923. Elle est considérée comme l'une des oeuvres les plus importantes de l'artiste.",
+      "images": {
+        "full": "images/paintings/full/composition_viii.jpg",
+        "icon": "images/paintings/icon/composition_viii.png"
+      },
+      "conversation": "conversations/composition_viii.json",
+      "crop": {
+        "square": {
+          "x": 591,
+          "y": 0,
+          "width": 2669,
+          "height": 2669,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "grey_tree",
+      "title": "Arbre argenté (grey tree)",
+      "artist": "Piet Mondrian",
+      "year": 1911,
+      "description": "Arbre argenté (grey tree) est une peinture de Piet Mondrian, réalisée en 1911. Elle représente un arbre dans un style cubiste, marquant une étape importante dans l'évolution de son style vers l'abstraction.",
+      "images": {
+        "full": "images/paintings/full/grey_tree.jpg",
+        "icon": "images/paintings/icon/grey_tree.png"
+      },
+      "conversation": "conversations/grey_tree.json",
+      "crop": {
+        "square": {
+          "x": 309,
+          "y": 0,
+          "width": 1744,
+          "height": 1745,
+          "matchPercentage": 0.9999
+        }
+      }
+    },
+    {
+      "name": "guernica",
+      "title": "Guernica",
+      "artist": "Pablo Picasso",
+      "year": 1937,
+      "description": "Guernica est une peinture murale de Pablo Picasso, réalisée en 1937. Elle a été peinte en réponse au bombardement de Guernica, une ville basque d'Espagne, par les aviateurs allemands et italiens alliés aux forces nationalistes de Franco.",
+      "images": {
+        "full": "images/paintings/full/guernica.jpg",
+        "icon": "images/paintings/icon/guernica.png"
+      },
+      "conversation": "conversations/guernica.json",
+      "crop": {
+        "square": {
+          "x": 1230,
+          "y": 0,
+          "width": 2060,
+          "height": 2060,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "i_and_village",
+      "title": "Moi et le Village",
+      "artist": "Marc Chagall",
+      "year": 1911,
+      "description": "Moi et le Village est une peinture de Marc Chagall, réalisée en 1911. Elle représente des souvenirs de son enfance en Biélorussie.",
+      "images": {
+        "full": "images/paintings/full/i_and_village.jpg",
+        "icon": "images/paintings/icon/i_and_village.png"
+      },
+      "conversation": "conversations/i_and_village.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 193,
+          "width": 903,
+          "height": 903,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    
+    
+    {
+      "name": "new_york_city_i",
+      "title": "New York City 1",
+      "artist": "Piet Mondrian",
+      "year": 1942,
+      "description": "New York City 1 est une peinture abstraite de Piet Mondrian, réalisée en 1942. Elle représente une vue abstraite de Manhattan avec des lignes et des couleurs primaires.",
+      "images": {
+        "full": "images/paintings/full/new_york_city_i.jpg",
+        "icon": "images/paintings/icon/new_york_city_i.png"
+      },
+      "conversation": "conversations/new_york_city_i.json",
+      "crop": {
+        "square": {
+          "x": 127,
+          "y": 281,
+          "width": 5436,
+          "height": 5436,
+          "matchPercentage": 0.9809
+        }
+      }
+    },
+    
+    
+   
+    
+    {
+      "name": "sea_of_ice",
+      "title": "La mer de glace",
+      "artist": "Caspar David Friedrich",
+      "year": 1824,
+      "description": "La mer de glace est une peinture de Caspar David Friedrich, réalisée en 1824. Elle représente un navire naufragé dans un paysage arctique.",
+      "images": {
+        "full": "images/paintings/full/sea_of_ice.jpg",
+        "icon": "images/paintings/icon/sea_of_ice.png"
+      },
+      "conversation": "conversations/sea_of_ice.json",
+      "crop": {
+        "square": {
+          "x": 247,
+          "y": 0,
+          "width": 1552,
+          "height": 1552,
+          "matchPercentage": 0.9915
+        }
+      }
+    },
+    
+    {
+      "name": "the_false_mirror",
+      "title": "Le faux miroir",
+      "artist": "René Magritte",
+      "year": 1928,
+      "description": "Le faux miroir est une peinture surréaliste de René Magritte, réalisée en 1928. Elle représente un oeil dont l'iris est remplacé par un ciel nuageux.",
+      "images": {
+        "full": "images/paintings/full/the_false_mirror.jpg",
+        "icon": "images/paintings/icon/the_false_mirror.png"
+      },
+      "conversation": "conversations/the_false_mirror.json",
+      "crop": {
+        "square": {
+          "x": 271,
+          "y": 0,
+          "width": 1656,
+          "height": 1656,
+          "matchPercentage": 0.9814
+        }
+      }
+    },
+    {
+      "name": "three_musicians",
+      "title": "Trois musiciens",
+      "artist": "Pablo Picasso",
+      "year": 1921,
+      "description": "Trois musiciens est une peinture de Pablo Picasso, réalisée en 1921. Elle représente trois personnages jouant de la musique.",
+      "images": {
+        "full": "images/paintings/full/three_musicians.jpg",
+        "icon": "images/paintings/icon/three_musicians.png"
+      },
+      "conversation": "conversations/three_musicians.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 0,
+          "width": 4345,
+          "height": 4345,
+          "matchPercentage": 0.9973
+        }
+      }
+    }

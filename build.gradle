@@ -1,0 +1,199 @@
+import java.net.URLClassLoader
+
+buildscript {
+  repositories {
+    mavenCentral()
+    maven { url 'https://s01.oss.sonatype.org' }
+    gradlePluginPortal()
+    mavenLocal()
+    google()
+    maven { url 'https://oss.sonatype.org/content/repositories/snapshots/' }
+    maven { url 'https://s01.oss.sonatype.org/content/repositories/snapshots/' }
+  }
+  dependencies {
+    classpath "com.badlogicgames.gdx:gdx-tools:$gdxVersion"
+  }
+}
+
+allprojects {
+  apply plugin: 'eclipse'
+  apply plugin: 'idea'
+
+  // This allows you to "Build and run using IntelliJ IDEA", an option in IDEA's Settings.
+  idea {
+    module {
+      outputDir file('build/classes/java/main')
+      testOutputDir file('build/classes/java/test')
+    }
+  }
+}
+
+configure(subprojects) {
+  apply plugin: 'java-library'
+  sourceCompatibility = 8
+
+  // From https://lyze.dev/2021/04/29/libGDX-Internal-Assets-List/
+  // The article can be helpful when using assets.txt in your project.
+  tasks.register('generateAssetList') {
+    inputs.dir("${project.rootDir}/assets/")
+    // projectFolder/assets
+    File assetsFolder = new File("${project.rootDir}/assets/")
+    // projectFolder/assets/assets.txt
+    File assetsFile = new File(assetsFolder, "assets.txt")
+    // delete that file in case we've already created it
+    assetsFile.delete()
+
+    // iterate through all files inside that folder
+    // convert it to a relative path
+    // and append it to the file assets.txt
+    fileTree(assetsFolder).collect { assetsFolder.relativePath(it) }.sort().each {
+      assetsFile.append(it + "\n")
+    }
+  }
+  processResources.dependsOn 'generateAssetList'
+
+  compileJava {
+    options.incremental = true
+  }
+}
+
+// Tâches pour créer les atlas de textures pour tous les personnages
+def charactersDir = file("${project.rootDir}/resources/images/characters")
+def characterTasks = []
+def pngquantExe = file("${project.rootDir}/tools/vendor/pngquant/pngquant.exe")
+
+if (charactersDir.exists()) {
+  charactersDir.listFiles().each { characterDir ->
+    if (characterDir.isDirectory() && new File(characterDir, "pack.json").exists()) {
+      def characterName = characterDir.name
+      def taskName = "texturePacker${characterName.capitalize()}"
+      
+      def characterTask = tasks.register(taskName, JavaExec) {
+        group = 'assets'
+        description = "Crée un atlas de textures pour le personnage ${characterName}"
+        
+        classpath = buildscript.configurations.classpath
+        mainClass = 'com.badlogic.gdx.tools.texturepacker.TexturePacker'
+        
+        def inputDir = file("${project.rootDir}/resources/images/characters/${characterName}")
+        def outputDir = file("${project.rootDir}/assets/images/characters/${characterName}")
+        def packFileName = characterName
+        
+        // TexturePacker détecte automatiquement pack.json dans le répertoire d'entrée
+        args = [
+          inputDir.absolutePath,
+          outputDir.absolutePath,
+          packFileName
+        ]
+        
+        // Forcer la résolution du classpath et créer le répertoire de sortie
+        doFirst {
+          buildscript.configurations.classpath.resolve()
+          outputDir.mkdirs()
+        }
+      }
+      
+      // Tâche de post-traitement avec pngquant
+      def pngquantTaskName = "pngquant${characterName.capitalize()}"
+      def pngquantTask = tasks.register(pngquantTaskName) {
+        group = 'assets'
+        description = "Optimise tous les PNG produits par TexturePacker pour ${characterName} avec pngquant"
+        
+        def outputDir = file("${project.rootDir}/assets/images/characters/${characterName}")
+        
+        // La tâche dépend de la tâche texturePacker correspondante
+        dependsOn characterTask
+        
+        doFirst {
+          if (!pngquantExe.exists()) {
+            throw new GradleException("pngquant.exe not found at ${pngquantExe.absolutePath}")
+          }
+          if (!outputDir.exists()) {
+            throw new GradleException("Output directory not found at ${outputDir.absolutePath}")
+          }
+        }
+        
+        doLast {
+          // Trouver tous les fichiers PNG dans le répertoire de sortie
+          def pngFiles = fileTree(outputDir).include('*.png').files
+          
+          if (pngFiles.isEmpty()) {
+            logger.warn("No PNG files found in ${outputDir.absolutePath}")
+            return
+          }
+          
+          // Traiter chaque fichier PNG avec pngquant
+          pngFiles.each { pngFile ->
+            logger.info("Processing ${pngFile.name} with pngquant...")
+            
+            def processBuilder = new ProcessBuilder(
+              pngquantExe.absolutePath,
+              '--verbose',
+              '--ordered',
+              '--speed=1',
+              '--quality=50-90',
+              '--ext=.png',
+              '--force',
+              pngFile.absolutePath
+            )
+            
+            processBuilder.directory(outputDir)
+            def process = processBuilder.start()
+            
+            // Capturer la sortie pour le logging
+            def output = new StringBuilder()
+            def error = new StringBuilder()
+            
+            process.inputStream.eachLine { line ->
+              output.append(line).append('\n')
+              logger.info("pngquant: ${line}")
+            }
+            
+            process.errorStream.eachLine { line ->
+              error.append(line).append('\n')
+              logger.warn("pngquant error: ${line}")
+            }
+            
+            def exitCode = process.waitFor()
+            
+            if (exitCode != 0) {
+              throw new GradleException("pngquant failed for ${pngFile.name} with exit code ${exitCode}")
+            }
+            
+            logger.info("Successfully processed ${pngFile.name}")
+          }
+        }
+      }
+      
+      // Faire en sorte que la tâche texturePacker déclenche automatiquement pngquant
+      characterTask.configure {
+        finalizedBy pngquantTask
+      }
+      
+      characterTasks.add(characterTask)
+    }
+  }
+}
+
+// Tâche parente pour créer tous les atlas
+tasks.register('texturePackerAll') {
+  group = 'assets'
+  description = 'Crée les atlas de textures pour tous les personnages'
+  dependsOn characterTasks
+}
+
+subprojects {
+  version = "$projectVersion"
+  ext.appName = 'testHTML'
+  repositories {
+    mavenCentral()
+    maven { url 'https://s01.oss.sonatype.org' }
+    // You may want to remove the following line if you have errors downloading dependencies.
+    mavenLocal()
+    maven { url 'https://oss.sonatype.org/content/repositories/snapshots/' }
+    maven { url 'https://s01.oss.sonatype.org/content/repositories/snapshots/' }
+    maven { url 'https://jitpack.io' }
+  }
+}
+
+eclipse.project.name = 'testHTML' + '-parent'

@@ -1,0 +1,124 @@
+{
+  "themeQuestions": {
+    "composition_1916": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Piet Mondrian",
+      "alternatives": ["Mondrian", "Composition 1916", "Composition en rouge, jaune, bleu et noir", "Piet Cornelis Mondrian", "P. Mondrian", "Mondrian Piet", "Mondrian Piet Cornelis"]
+    },
+    "marie_therese": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Pablo Picasso",
+      "alternatives": ["Picasso", "Marie-Thérèse", "Portrait de Marie-Thérèse", "P. Picasso", "Pablo Ruiz Picasso", "Picasso Pablo"]
+    },
+    "numbers_constellations": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Joan Miró",
+      "alternatives": ["Miró", "Nombres et constellations", "Numbers and Constellations", "J. Miró", "Joan Miró i Ferrà", "Constellations", "Miró Joan"]
+    },
+    "on_white_ii": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Wassily Kandinsky",
+      "alternatives": ["Kandinsky", "Sur blanc II", "On White II", "Vassily Kandinsky", "W. Kandinsky", "Vasily Kandinsky", "Kandinsky Wassily", "Kandinsky Vassily", "Kandinsky Vasily"]
+    },
+    "tree_of_life": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Gustav Klimt",
+      "alternatives": ["Klimt", "L'Arbre de vie", "Tree of Life", "G. Klimt", "Der Lebensbaum", "Klimt Gustav"]
+    },
+    "wave": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Hokusai",
+      "alternatives": ["Katsushika Hokusai", "La Grande Vague de Kanagawa", "The Great Wave", "K. Hokusai", "Hokusai Katsushika", "La Vague", "Hokusai Katsushika"]
+    },
+    "impression": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Claude Monet",
+      "alternatives": ["Monet", "Impression, soleil levant", "Soleil levant", "C. Monet", "Impression Sunrise", "Monet Claude"]
+    },
+    "naissance_de_venus": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Sandro Botticelli",
+      "alternatives": ["Botticelli", "La Naissance de Vénus", "Birth of Venus", "S. Botticelli", "Alessandro di Mariano Filipepi", "Botticelli Sandro"]
+    },
+    "nympheas": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Claude Monet",
+      "alternatives": ["Monet", "Les Nymphéas", "Nénuphars", "Water Lilies", "C. Monet", "Les Nymphéas de Giverny", "Monet Claude"]
+    },
+    "yole": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Pierre-Auguste Renoir",
+      "alternatives": ["Renoir", "La Yole", "The Skiff", "P. A. Renoir", "P. Renoir", "Renoir Pierre-Auguste"]
+    },
+    "excursionniste": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Pierre-Auguste Renoir",
+      "alternatives": ["Renoir", "L'Excursionniste", "The Excursionist", "P. A. Renoir", "P. Renoir", "Renoir Pierre-Auguste"]
+    },
+    "tour_de_babel": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Pieter Brueghel l'Ancien",
+      "alternatives": ["Brueghel", "La Tour de Babel", "Tower of Babel", "P. Brueghel", "Bruegel", "Brueghel Pieter"]
+    },
+    "scapigliata": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Leonardo da Vinci",
+      "alternatives": ["Léonard de Vinci", "da Vinci", "La Scapigliata", "Leonardo di ser Piero da Vinci", "L. da Vinci", "da Vinci Leonardo", "da Vinci Leonardo di ser Piero"]
+    },
+    "kiss": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Gustav Klimt",
+      "alternatives": ["Klimt", "Le Baiser", "The Kiss", "G. Klimt", "Der Kuss", "Klimt Gustav"]
+    },
+    "starry_night": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Vincent van Gogh",
+      "alternatives": ["Van Gogh", "La Nuit étoilée", "Starry Night", "Vincent Willem van Gogh", "V. van Gogh", "van Gogh Vincent", "van Gogh Vincent Willem"]
+    },
+    "mona_lisa": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Leonardo da Vinci",
+      "alternatives": ["Léonard de Vinci", "da Vinci", "La Joconde", "Joconde", "Mona Lisa", "Leonardo di ser Piero da Vinci", "L. da Vinci", "da Vinci Leonardo", "da Vinci Leonardo di ser Piero"]
+    },
+    "femmes_tahiti": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Paul Gauguin",
+      "alternatives": ["Gauguin", "Femmes de Tahiti", "Tahitian Women", "P. Gauguin", "Eugène Henri Paul Gauguin", "Gauguin Paul"]
+    },
+    "le_desespere": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Gustave Courbet",
+      "alternatives": ["Courbet", "Le Désespéré", "The Desperate Man", "G. Courbet", "Jean Désiré Gustave Courbet", "Courbet Gustave"]
+    },
+    "vertumnus": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Giuseppe Arcimboldo",
+      "alternatives": ["Arcimboldo", "Vertumnus", "Vertumne", "G. Arcimboldo", "L'Empereur Rodolphe II en Vertumne", "Arcimboldo Giuseppe"]
+    },
+    "the_milkmaid": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Johannes Vermeer",
+      "alternatives": ["Vermeer", "La Laitière", "The Milkmaid", "Jan Vermeer", "J. Vermeer", "Johannes van der Meer", "Vermeer Johannes", "Vermeer Jan"]
+    },
+    "son_of_man": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "René Magritte",
+      "alternatives": ["Magritte", "Le Fils de l'homme", "The Son of Man", "R. Magritte", "René François Ghislain Magritte", "Magritte René"]
+    },
+    "pearl": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Johannes Vermeer",
+      "alternatives": ["Vermeer", "La Jeune Fille à la perle", "Girl with a Pearl Earring", "Jan Vermeer", "J. Vermeer", "Johannes van der Meer", "Vermeer Johannes", "Vermeer Jan"]
+    },
+    "card_players": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Paul Cézanne",
+      "alternatives": ["Cézanne", "Les Joueurs de cartes", "Card Players", "P. Cézanne", "Paul Cézanne", "Les Joueurs", "Cézanne Paul"]
+    },
+    "tournesols": {
+      "question": "Donner soit le titre de l'oeuvre, soit le nom de son créateur...",
+      "answer": "Vincent van Gogh",
+      "alternatives": ["Van Gogh", "Les Tournesols", "Sunflowers", "V. van Gogh", "Vincent Willem van Gogh", "van Gogh Vincent"]
+    }
+  }
+} 

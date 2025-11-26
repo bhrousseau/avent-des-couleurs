@@ -1,0 +1,51 @@
+{
+  "outro": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "scaleY": 0.75,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "character": "tomato",
+        "position": "left",
+        "scaleY": 0.4,
+        "animations": {
+          "start": "floating",
+          "loop": ["floating"],
+          "end": "floating"
+        },
+        "phrases": [
+          "Nom d'une Tomate ! Mais tu m'as dépouillé de la collection que j'avais brillamment volée !",
+          "Argh! Je suis battu, tu as déjoué tous mes pièges !",
+          "Je suis anéanti, je n'ai plus de jus... Mais je n'ai pas dit mon dernier mot, je reviendrai plus fort !"
+        ]
+      },
+      {
+        "phrases": [
+          "Incroyable, toute ma collection est là !",
+          "Tu as triomphé de Tomato et pas une trace de chocolat sur les oeuvres !"
+        ]
+      },
+      {
+        "phrases": [
+          "Tu as rendu à mon salon sa splendeur et sauvé mon réveillon de Noël !",
+          "Je vais pouvoir terminer mes préparatifs de Noël en profitant de la beauté de ces oeuvres.",
+          "Merci pour ton aide et bonne fête de fin d'année !"
+        ]
+      }
+    ]
+  }
+ 
+}
