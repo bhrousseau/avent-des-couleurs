@@ -1,0 +1,52 @@
+{
+  "help-intro": {
+    "character": "star",
+    "position": "right",
+    "scaleY": 0.75,
+    "autoAdvance": true,
+    "nextSequence": "help",
+    "animations": {
+      "start": "talk",
+      "loop": "talk",
+      "end": {
+        "name": "talk",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "L'énigme te donne du fil à retordre ?",
+          "Pas de panique ! Je suis Tricks, ta bonne étoile !",
+          "Je peux éclairer ton chemin et t'ouvrir l'accès à la prochaine porte !!!"
+          ]
+      }
+    ]
+  },
+  "help": {
+    "character": "star",
+    "position": "right",
+    "scaleY": 0.75,
+    "animations": {
+      "start": "talk",
+      "loop": "talk",
+      "end": {
+        "name": "talk",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Suffit de demander... Trick...Trick...Trick... et ton énigme est résolue !",
+          {
+            "text": "Veux-tu que je résolve l'énigme pour toi ?",
+            "question": "cheat"
+          }
+          ]
+      }
+    ]
+  }
+}

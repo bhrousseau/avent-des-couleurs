@@ -1,0 +1,75 @@
+{
+  "intro": {
+    "character": "tomato",
+    "position": "left",
+    "scaleY": 0.4,
+    "autoAdvance": true,
+    "animations": {
+      "start": "floating",
+      "loop": ["floating"],
+      "end": "floating"
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Splitch ! Ils sont tous là ...",
+          "Splatch ! Ils sont masqués ...",
+          "Sploutch ! Ils sont à mouAH AH AH AH !!!"
+        ]
+      },
+      {
+        "character": "master",
+        "position": "right",
+        "scaleY": 0.75,
+        "animations": {
+          "start": "scary",
+          "loop":"scary",
+          "end": {
+            "name": "talk start",
+            "reverse": true,
+            "startFrame": 20
+          }
+        },
+        "phrases": [
+          "Tous mes tableaux ont disparu.",
+          "A l'aide ! C'est inhumain !"
+        ]
+      },
+      {
+        "phrases": [
+          "Normal, je suis une tomate.",
+          "Pff, haha ! Qui d'autre pourrait sortir une blague pareille ?"
+        ]
+      },
+      {
+        "character": "master",
+        "position": "right",
+        "scaleY": 0.75,
+        "animations": {
+          "start": "scary",
+          "loop":"scary",
+          "end": {
+            "name": "talk start",
+            "reverse": true,
+            "startFrame": 20
+          }
+        },
+        "phrases": [
+          "Oh non ! C'est impossible !",
+          "Mon réveillon de Noël est fichu !"
+        ]
+      },
+      {
+        "phrases": [
+          "Aïe ! #@#$! l'esprit de Noël vient de me frapper ...",
+          "Je te donne une chance de récupérer tes tableaux.",
+          "Chaque jour, frappe à la bonne porte et relève le défi.",
+          "Ne t'emballe pas!",
+          "Tu triomphes, la porte suivante s'ouvrira.",
+          "Tu perds, tu stagnes !",
+          "A toi de déjouer mes pièges, jour après jour pour récupérer tes 24 tableaux."
+        ]
+      }
+    ]
+  }
+}

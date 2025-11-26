@@ -1,0 +1,573 @@
+
+klimt.png
+size: 4096, 4096
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+default/klimt_00001_
+  rotate: false
+  xy: 1, 3673
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00002_
+  rotate: false
+  xy: 1, 3367
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00003_
+  rotate: false
+  xy: 307, 3673
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00004_
+  rotate: false
+  xy: 1, 3061
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00005_
+  rotate: false
+  xy: 307, 3367
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00006_
+  rotate: false
+  xy: 613, 3673
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00007_
+  rotate: false
+  xy: 1, 2755
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00008_
+  rotate: false
+  xy: 307, 3061
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00009_
+  rotate: false
+  xy: 613, 3367
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00010_
+  rotate: false
+  xy: 919, 3673
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00011_
+  rotate: false
+  xy: 1, 2449
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00012_
+  rotate: false
+  xy: 307, 2755
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00013_
+  rotate: false
+  xy: 613, 3061
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00014_
+  rotate: false
+  xy: 919, 3367
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00015_
+  rotate: false
+  xy: 1225, 3673
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00016_
+  rotate: false
+  xy: 1, 2143
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00017_
+  rotate: false
+  xy: 307, 2449
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00018_
+  rotate: false
+  xy: 613, 2755
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00019_
+  rotate: false
+  xy: 919, 3061
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00020_
+  rotate: false
+  xy: 1225, 3367
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00021_
+  rotate: false
+  xy: 1531, 3673
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00022_
+  rotate: false
+  xy: 1, 1837
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00023_
+  rotate: false
+  xy: 307, 2143
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00024_
+  rotate: false
+  xy: 613, 2449
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00025_
+  rotate: false
+  xy: 919, 2755
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00026_
+  rotate: false
+  xy: 1225, 3061
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00027_
+  rotate: false
+  xy: 1531, 3367
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00028_
+  rotate: false
+  xy: 1837, 3673
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00029_
+  rotate: false
+  xy: 1, 1531
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00030_
+  rotate: false
+  xy: 307, 1837
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00031_
+  rotate: false
+  xy: 613, 2143
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00032_
+  rotate: false
+  xy: 919, 2449
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00033_
+  rotate: false
+  xy: 1225, 2755
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00034_
+  rotate: false
+  xy: 1531, 3061
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00035_
+  rotate: false
+  xy: 1837, 3367
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00036_
+  rotate: false
+  xy: 2143, 3673
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00037_
+  rotate: false
+  xy: 1, 1225
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00038_
+  rotate: false
+  xy: 307, 1531
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00039_
+  rotate: false
+  xy: 613, 1837
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00040_
+  rotate: false
+  xy: 919, 2143
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00041_
+  rotate: false
+  xy: 1225, 2449
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00042_
+  rotate: false
+  xy: 1531, 2755
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00043_
+  rotate: false
+  xy: 1837, 3061
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00044_
+  rotate: false
+  xy: 2143, 3367
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00045_
+  rotate: false
+  xy: 2449, 3673
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00046_
+  rotate: false
+  xy: 1, 919
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00047_
+  rotate: false
+  xy: 307, 1225
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00048_
+  rotate: false
+  xy: 613, 1531
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00049_
+  rotate: false
+  xy: 919, 1837
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00050_
+  rotate: false
+  xy: 1225, 2143
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00051_
+  rotate: false
+  xy: 1531, 2449
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00052_
+  rotate: false
+  xy: 1837, 2755
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00053_
+  rotate: false
+  xy: 2143, 3061
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00054_
+  rotate: false
+  xy: 2449, 3367
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00055_
+  rotate: false
+  xy: 2755, 3673
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00056_
+  rotate: false
+  xy: 1, 613
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00057_
+  rotate: false
+  xy: 307, 919
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00058_
+  rotate: false
+  xy: 613, 1225
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00059_
+  rotate: false
+  xy: 919, 1531
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00060_
+  rotate: false
+  xy: 1225, 1837
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00061_
+  rotate: false
+  xy: 1531, 2143
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00062_
+  rotate: false
+  xy: 1837, 2449
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00063_
+  rotate: false
+  xy: 2143, 2755
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00064_
+  rotate: false
+  xy: 2449, 3061
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00065_
+  rotate: false
+  xy: 2755, 3367
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00066_
+  rotate: false
+  xy: 3061, 3673
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00067_
+  rotate: false
+  xy: 1, 307
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00068_
+  rotate: false
+  xy: 307, 613
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00069_
+  rotate: false
+  xy: 613, 919
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00070_
+  rotate: false
+  xy: 919, 1225
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00071_
+  rotate: false
+  xy: 1225, 1531
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00072_
+  rotate: false
+  xy: 1531, 1837
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00073_
+  rotate: false
+  xy: 1837, 2143
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00074_
+  rotate: false
+  xy: 2143, 2449
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00075_
+  rotate: false
+  xy: 2449, 2755
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00076_
+  rotate: false
+  xy: 2755, 3061
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00077_
+  rotate: false
+  xy: 3061, 3367
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00078_
+  rotate: false
+  xy: 3367, 3673
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00079_
+  rotate: false
+  xy: 1, 1
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00080_
+  rotate: false
+  xy: 307, 307
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+default/klimt_00081_
+  rotate: false
+  xy: 613, 613
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1

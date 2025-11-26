@@ -1,0 +1,105 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé Composition (1916) de Piet Mondrian.",
+          "Cette oeuvre fondamentale marque une étape cruciale vers le néoplasticisme.",
+          "Un moment clé de l'histoire de l'art abstrait.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier quelque chose de fascinant...",
+          "Cette oeuvre marque une transition capitale dans l'art de Mondrian.",
+          "Il abandonne progressivement la figuration pour la pure abstraction.",
+          "Chaque ligne, chaque forme, est une étape vers l'absolu.",
+          "C'est émouvant de voir cette évolution."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez cette composition...",
+          "On sent encore l'influence du cubisme.",
+          "Mais Mondrian va bien plus loin.",
+          "Il cherche l'essence même de la forme et de la couleur.",
+          "Cette oeuvre est comme un pont entre deux mondes.",
+          "C'est extraordinaire !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Mondrian a passé des années à peindre des arbres et des paysages.",
+          "Puis, peu à peu, il a réduit toute chose à des lignes et des plans.",
+          "Cette oeuvre de 1916 montre ce moment où il trouve son langage unique.",
+          "C'est la naissance d'un génie."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Mondrian cherchait à représenter l'harmonie universelle ?",
+          "Il croyait que l'art devait révéler les lois qui gouvernent la nature.",
+          "Ces lignes et ces couleurs ne sont pas arbitraires.",
+          "Elles répondent à un ordre profond.",
+          "C'est magnifique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, cette oeuvre a influencé tout l'art du XXe siècle.",
+          "L'architecture, le design, la mode...",
+          "Tout s'est inspiré de cette esthétique.",
+          "Mondrian a créé un langage visuel universel.",
+          "Pouvoir contempler cette oeuvre originale est un privilège rare."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est assister à une révolution artistique.",
+          "Mondrian a ouvert des portes que personne n'avait osé pousser avant lui.",
+          "Cette composition est un manifeste pour un art nouveau.",
+          "C'est un trésor d'une valeur inestimable."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "themes": [
+    {
+      "name": "composition_1916",
+      "title": "Composition (1916)",
+      "artist": "Piet Mondrian",
+      "year": 1916,
+      "description": "Composition (1916) est une peinture abstraite de Piet Mondrian, réalisée en 1916. Elle représente une étape importante dans l'évolution de son style vers le néoplasticisme.",
+      "images": {
+        "full": "images/paintings/full/composition_1916.jpg",
+        "icon": "images/paintings/icon/composition_1916.png"
+      },
+      "conversation": "conversations/composition_1916.json",
+      "crop": {
+        "square": {
+          "x": 22,
+          "y": 0,
+          "width": 3368,
+          "height": 3368,
+          "matchPercentage": 0.9044
+        }
+      }
+    },
+    {
+      "name": "marie_therese",
+      "title": "Marie Therese",
+      "artist": "Pablo Picasso",
+      "year": 1937,
+      "description": "Marie Therese est une peinture de Pablo Picasso, réalisée en 1923. Elle représente Marie-Thérèse Walter.",
+      "images": {
+        "full": "images/paintings/full/marie_therese.jpg",
+        "icon": "images/paintings/icon/marie_therese.png"
+      },
+      "conversation": "conversations/marie_therese.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 248,
+          "width": 2000,
+          "height": 2000,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "numbers_constellations",
+      "title": "Chiffres et constellations",
+      "artist": "Joan Miró",
+      "year": 1941,
+      "description": "Chiffres et constellations est une peinture de Joan Miró, réalisée en 1941. Elle représente des formes abstraites et des symboles.",
+      "images": {
+        "full": "images/paintings/full/numbers_constellations.jpg",
+        "icon": "images/paintings/icon/numbers_constellations.png"
+      },
+      "conversation": "conversations/numbers_constellations.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 278,
+          "width": 2491,
+          "height": 2491,
+          "matchPercentage": 0.9998
+        }
+      }
+    },    
+    {
+      "name": "on_white_ii",
+      "title": "Sur Blanc II",
+      "artist": "Wassily Kandinsky",
+      "year": 1923,
+      "description": "Sur Blanc II est une peinture abstraite de Wassily Kandinsky, réalisée en 1923. Elle fait partie de la période Bauhaus de l'artiste.",
+      "images": {
+        "full": "images/paintings/full/on_white_ii.jpg",
+        "icon": "images/paintings/icon/on_white_ii.png"
+      },
+      "conversation": "conversations/on_white_ii.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 101,
+          "width": 2921,
+          "height": 2921,
+          "matchPercentage": 0.9889
+        }
+      }
+    },
+    {
+      "name": "tree_of_life",
+      "title": "L'arbre de vie",
+      "artist": "Gustav Klimt",
+      "year": 1909,
+      "description": "L'arbre de vie est une peinture murale de Gustav Klimt, réalisée en 1909. Elle fait partie d'une série de trois peintures pour le palais Stoclet à Bruxelles.",
+      "images": {
+        "full": "images/paintings/full/tree_of_life.jpg",
+        "icon": "images/paintings/icon/tree_of_life.png"
+      },
+      "conversation": "conversations/tree_of_life.json",
+      "crop": {
+        "square": {
+          "x": 300,
+          "y": 0,
+          "width": 1201,
+          "height": 1201,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "wave",
+      "title": "La Grande vague de Kanagawa",
+      "artist": "Katsushika Hokusai",
+      "year": 1831,
+      "description": "La Grande Vague de Kanagawa est une estampe japonaise de l'ukiyo-e, réalisée par Katsushika Hokusai vers 1830-1831. C'est la première estampe de la série Trente-six vues du mont Fuji.",
+      "images": {
+        "full": "images/paintings/full/wave.jpg",
+        "icon": "images/paintings/icon/wave.png"
+      },
+      "conversation": "conversations/wave.json",
+      "crop": {
+        "square": {
+          "x": 632,
+          "y": 0,
+          "width": 2594,
+          "height": 2594,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "impression",
+      "title": "Impression, Soleil Levant",
+      "artist": "Claude Monet",
+      "year": 1872,
+      "description": "Impression, Soleil Levant est un tableau de Claude Monet, peint en 1872. Il a donné son nom au mouvement impressionniste.",
+      "images": {
+        "full": "images/paintings/full/impression.jpg",
+        "icon": "images/paintings/icon/impression.png"
+      },
+      "conversation": "conversations/impression.json",
+      "crop": {
+        "square": {
+          "x": 129,
+          "y": 0,
+          "width": 907,
+          "height": 907,
+          "matchPercentage": 0.9874
+        }
+      }
+    },
+    {
+      "name": "naissance_de_venus",
+      "title": "Naissance de Venus",
+      "artist": "Sandro Botticelli",
+      "year": 1485,
+      "description": "Naissance de Venus est une peinture de Sandro Botticelli, réalisée en 1485. Elle représente la naissance de Venus.",
+      "images": {
+        "full": "images/paintings/full/naissance_de_venus.jpg",
+        "icon": "images/paintings/icon/naissance_de_venus.png"
+      },
+      "conversation": "conversations/naissance_de_venus.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 253,
+          "width": 1094,
+          "height": 1094,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "nympheas",
+      "title": "Les Nymphéas",
+      "artist": "Claude Monet",
+      "year": 1914,
+      "description": "Les Nymphéas est une série d'environ 250 peintures à l'huile de Claude Monet, réalisées entre 1914 et 1926. Ces oeuvres représentent le jardin d'eau de Monet à Giverny.",
+      "images": {
+        "full": "images/paintings/full/nympheas.jpg",
+        "icon": "images/paintings/icon/nympheas.png"
+      },
+      "conversation": "conversations/nympheas.json",
+      "crop": {
+        "square": {
+          "x": 375,
+          "y": 0,
+          "width": 2475,
+          "height": 2475,
+          "matchPercentage": 0.9957
+        }
+      }
+    },
+    {
+      "name": "yole",
+      "title": "La Yole",
+      "artist": "Pierre-Auguste Renoir",
+      "year": 1875,
+      "description": "La Yole est une peinture de Pierre-Auguste Renoir, réalisée en 1875. Elle représente une yole dans un paysage.",
+      "images": {
+        "full": "images/paintings/full/yole.jpg",
+        "icon": "images/paintings/icon/yole.png"
+      },
+      "conversation": "conversations/yole.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 525,
+          "width": 3285,
+          "height": 3285,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "excursionniste",
+      "title": "Excursionniste",
+      "artist": "Pierre-Auguste Renoir",
+      "year": 1888,
+      "description": "Excursionniste est une peinture de Pierre-Auguste Renoir, réalisée en 1888. Elle représente un excursionniste dans un paysage.",
+      "images": {
+        "full": "images/paintings/full/excursionniste.jpg",
+        "icon": "images/paintings/icon/excursionniste.png"
+      },
+      "conversation": "conversations/excursionniste.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 93,
+          "width": 814,
+          "height": 814,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "tour_de_babel",
+      "title": "La tour de Babel",
+      "artist": "Pieter Brueghel l'Ancien",
+      "year": 1563,
+      "description": "La tour de Babel est une peinture de Pieter Brueghel l'Ancien, réalisée en 1563. Elle représente la tour de Babel.",
+      "images": {
+        "full": "images/paintings/full/the_tower_of_babel.jpg",
+        "icon": "images/paintings/icon/the_tower_of_babel.png"
+      },
+      "conversation": "conversations/tour_de_babel.json",
+      "crop": {
+        "square": {
+          "x": 343,
+          "y": 0,
+          "width": 1873,
+          "height": 1873,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "scapigliata",
+      "title": "La Scapigliata",
+      "artist": "Leonardo da Vinci",
+      "year": 1508,
+      "description": "La Scapigliata est une peinture de Leonardo da Vinci, réalisée vers 1508. Elle représente une tête de jeune femme aux cheveux ébouriffés.",
+      "images": {
+        "full": "images/paintings/full/scapigliata.jpg",
+        "icon": "images/paintings/icon/scapigliata.png"
+      },
+      "conversation": "conversations/scapigliata.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 214,
+          "width": 1430,
+          "height": 1430,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "kiss",
+      "title": "Le Baiser",
+      "artist": "Gustav Klimt",
+      "year": 1908,
+      "description": "Le Baiser est une peinture de Gustav Klimt, réalisée entre 1907 et 1908. C'est l'une des oeuvres les plus célèbres de l'artiste et du mouvement Art nouveau.",
+      "images": {
+        "full": "images/paintings/full/kiss.jpg",
+        "icon": "images/paintings/icon/kiss.png"
+      },
+      "conversation": "conversations/kiss.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 0,
+          "width": 7376,
+          "height": 7376,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "starry_night",
+      "title": "La Nuit Étoilée",
+      "artist": "Vincent Van Gogh",
+      "year": 1889,
+      "description": "La Nuit étoilée est une peinture de Vincent van Gogh réalisée en juin 1889. Elle représente la vue depuis la fenêtre de sa chambre à l'asile de Saint-Paul-de-Mausole à Saint-Rémy-de-Provence.",
+      "images": {
+        "full": "images/paintings/full/starry_night.jpg",
+        "icon": "images/paintings/icon/starry_night.png"
+      },
+      "conversation": "conversations/starry_night.json",
+      "crop": {
+        "square": {
+          "x": 216,
+          "y": 30,
+          "width": 1440,
+          "height": 1440,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "mona_lisa",
+      "title": "La Joconde",
+      "artist": "Léonard de Vinci",
+      "year": 1503,
+      "description": "La Joconde, ou Portrait de Mona Lisa, est un tableau de Léonard de Vinci, réalisé entre 1503 et 1519. C'est l'un des portraits les plus célèbres au monde.",
+      "images": {
+        "full": "images/paintings/full/mona_lisa.jpg",
+        "icon": "images/paintings/icon/mona_lisa.png"
+      },
+      "conversation": "conversations/mona_lisa.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 0,
+          "width": 2835,
+          "height": 2835,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "femmes_tahiti",
+      "title": "Femmes de Tahiti",
+      "artist": "Paul Gauguin",
+      "year": 1899,
+      "description": "Femmes de Tahiti est une peinture de Paul Gauguin, réalisée en 1899. Elle représente des femmes de Tahiti.",
+      "images": {
+        "full": "images/paintings/full/femmes_de_tahiti.jpg",
+        "icon": "images/paintings/icon/femmes_de_tahiti.png"
+      },
+      "conversation": "conversations/femmes_tahiti.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 403,
+          "width": 2369,
+          "height": 2369,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "le_desespere",
+      "title": "Le désespéré",
+      "artist": "Gustave Courbet",
+      "year": 1857,
+      "description": "Le Désespéré est un autoportrait de Gustave Courbet réalisé entre 1843 et 1845",
+      "images": {
+        "full": "images/paintings/full/le_desespere.jpg",
+        "icon": "images/paintings/icon/le_desespere.png"
+      },
+      "conversation": "conversations/le_desespere.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 136,
+          "width": 1228,
+          "height": 1228,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "vertumnus",
+      "title": "Vertumne",
+      "artist": "Giuseppe Arcimboldo",
+      "year": 1590,
+      "description": "Vertumne est une peinture de Giuseppe Arcimboldo, réalisée en 1590. Elle représente l'empereur Rodolphe II sous la forme d'une tête composée de fruits et légumes.",
+      "images": {
+        "full": "images/paintings/full/vertumnus.jpg",
+        "icon": "images/paintings/icon/vertumnus.png"
+      },
+      "conversation": "conversations/vertumnus.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 0,
+          "width": 3164,
+          "height": 3164,
+          "matchPercentage": 0.9981
+        }
+      }
+    },
+    {
+      "name": "the_milkmaid",
+      "title": "La laitière",
+      "artist": "Johannes Vermeer",
+      "year": 1658,
+      "description": "La laitière est une peinture de Johannes Vermeer, réalisée vers 1658. Elle représente une servante versant du lait dans un récipient, dans un intérieur hollandais du XVIIe siècle.",
+      "images": {
+        "full": "images/paintings/full/the_milkmaid.jpg",
+        "icon": "images/paintings/icon/the_milkmaid.png"
+      },
+      "conversation": "conversations/the_milkmaid.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 242,
+          "width": 4000,
+          "height": 4000,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "son_of_man",
+      "title": "Le fils de l'homme",
+      "artist": "René Magritte",
+      "year": 1964,
+      "description": "Le fils de l'homme est une peinture de René Magritte, réalisée en 1964. Elle représente un homme en costume avec une pomme devant son visage.",
+      "images": {
+        "full": "images/paintings/full/son_of_man.jpg",
+        "icon": "images/paintings/icon/son_of_man.png"
+      },
+      "conversation": "conversations/son_of_man.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 0,
+          "width": 3417,
+          "height": 3417,
+          "matchPercentage": 1.0000
+        }
+      }
+    },
+    {
+      "name": "pearl",
+      "title": "La Jeune fille à la perle",
+      "artist": "Johannes Vermeer",
+      "year": 1665,
+      "description": "La Jeune Fille à la perle est une peinture à l'huile sur toile réalisée par le peintre néerlandais Johannes Vermeer vers 1665. Le tableau est conservé au Mauritshuis de La Haye.",
+      "images": {
+        "full": "images/paintings/full/pearl.jpg",
+        "icon": "images/paintings/icon/pearl.png"
+      },
+      "conversation": "conversations/pearl.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 398,
+          "width": 1861,
+          "height": 1861,
+          "matchPercentage": 0.9807
+        }
+      }
+    },
+    {
+      "name": "card_players",
+      "title": "Les joueurs de cartes",
+      "artist": "Paul Cézanne",
+      "year": 1895,
+      "description": "Les joueurs de cartes est une série de peintures de Paul Cézanne, réalisées entre 1890 et 1895. Elle représente des paysans jouant aux cartes.",
+      "images": {
+        "full": "images/paintings/full/card_players.jpg",
+        "icon": "images/paintings/icon/card_players.png"
+      },
+      "conversation": "conversations/card_players.json",
+      "crop": {
+        "square": {
+          "x": 542,
+          "y": 0,
+          "width": 4961,
+          "height": 4961,
+          "matchPercentage": 0.9914
+        }
+      }
+    },
+    {
+      "name": "tournesols",
+      "title": "Les tournesols",
+      "artist": "Vincent van Gogh",
+      "year": 1889,
+      "description": "Les tournesols est une peinture de Vincent van Gogh, réalisée en 1889.",
+      "images": {
+        "full": "images/paintings/full/tournesols.jpg",
+        "icon": "images/paintings/icon/tournesols.png"
+      },
+      "conversation": "conversations/tournesols.json",
+      "crop": {
+        "square": {
+          "x": 0,
+          "y": 538,
+          "width": 3349,
+          "height": 3349,
+          "matchPercentage": 1.0000
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé Impression, Soleil Levant de Claude Monet.",
+          "Cette oeuvre de 1872 a donné son nom à tout un mouvement artistique !",
+          "Le premier tableau de l'impressionnisme.",
+          "Bravo pour votre détermination !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous révéler quelque chose d'extraordinaire...",
+          "Ce tableau a été créé au Havre, au petit matin.",
+          "Monet a capturé cette lumière fugace du lever du soleil.",
+          "C'est cette recherche de l'instant qui allait révolutionner l'art.",
+          "N'est-ce pas merveilleux ?"
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ce soleil...",
+          "Il semble flotter dans la brume.",
+          "Monet a peint ce qu'il voyait réellement, pas ce qu'il savait être là.",
+          "Cette approche a choqué les critiques de l'époque.",
+          "Mais c'était le début d'une révolution !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Le titre de ce tableau a été donné par un critique qui l'a moqué.",
+          "'Impression' !",
+          "Il voulait dire que c'était inachevé.",
+          "Mais Monet et ses amis ont adopté ce nom avec fierté.",
+          "Et voilà comment est né l'impressionnisme !",
+          "C'est historique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Monet peignait très rapidement ?",
+          "Il fallait capturer la lumière avant qu'elle ne change.",
+          "Ces coups de pinceau visibles, ces touches de couleur, c'était une nécessité pour saisir l'instant.",
+          "C'est cette urgence qui donne toute sa vie au tableau."
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, ce tableau a été volé en 1985 !",
+          "Il a été retrouvé cinq ans plus tard.",
+          "Aujourd'hui, il est l'un des plus précieux de l'art moderne.",
+          "Mais au-delà de sa valeur, c'est son importance historique qui compte.",
+          "C'est le point de départ de tout l'art moderne."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est voir la naissance d'un nouveau regard sur le monde.",
+          "Monet nous apprend à voir la beauté dans l'instant fugace, dans la lumière changeante.",
+          "Cette oeuvre est un manifeste pour la liberté de voir.",
+          "C'est magnifique !"
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

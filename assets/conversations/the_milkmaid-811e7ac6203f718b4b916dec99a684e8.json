@@ -1,0 +1,103 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé La laitière de Johannes Vermeer.",
+          "Cette oeuvre de 1658 est un chef-d'oeuvre de l'âge d'or hollandais.",
+          "Une scène de vie d'une beauté intemporelle.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret merveilleux...",
+          "Vermeer a peint cette servante avec une dignité extraordinaire.",
+          "Il élevait les tâches quotidiennes au rang d'art.",
+          "Cette laitière devient une figure noble et éternelle.",
+          "C'est touchant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez cette lumière...",
+          "Elle vient de la gauche et baigne toute la scène.",
+          "Vermeer était un maître absolu du clair-obscur.",
+          "Il capturait cette lumière douce comme personne.",
+          "C'est magique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Ce geste de verser le lait...",
+          "Il semble suspendu dans le temps.",
+          "Vermeer a capturé un instant parfait, éternel.",
+          "On sent presque le bruit du lait qui coule.",
+          "C'est comme assister à la scène."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Vermeer peignait très lentement ?",
+          "Il ne créait que deux ou trois tableaux par an.",
+          "Chaque détail était pensé et repensé.",
+          "Cette laitière est le fruit de mois de travail.",
+          "C'est précieux."
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, ce tableau a été volé plusieurs fois !",
+          "Il est si précieux que les voleurs ne peuvent résister.",
+          "Mais heureusement, il est toujours retrouvé.",
+          "Sa beauté appartient à l'humanité.",
+          "C'est essentiel."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire : contempler cette oeuvre c'est entrer dans l'univers intime de Vermeer.",
+          "Il nous montre que la beauté est partout, même dans les gestes les plus simples.",
+          "Cette oeuvre est un trésor d'humanité et de poésie."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

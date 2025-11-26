@@ -1,0 +1,105 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé La Scapigliata de Leonardo da Vinci.",
+          "Cette oeuvre de 1508 représente une jeune femme aux cheveux ébouriffés.",
+          "Un chef-d'oeuvre de douceur et de grâce.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret merveilleux...",
+          "Ce portrait n'est pas terminé.",
+          "Léonard l'a laissé en l'état.",
+          "Et pourtant, cette incomplétude ajoute à sa beauté.",
+          "On y voit le processus de création d'un génie.",
+          "C'est précieux."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ces cheveux...",
+          "Ils semblent danser dans le vent.",
+          "Léonard a utilisé son sfumato, cette technique qui estompe les contours.",
+          "Tout est doux, tout est fluide.",
+          "Cette maîtrise est absolument remarquable.",
+          "C'est sublime !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Ce regard baissé...",
+          "Il y a une modestie et une grâce qui touchent le coeur.",
+          "Léonard savait capturer l'âme de ses modèles.",
+          "Cette jeune femme semble rêver, penser à quelque chose de doux.",
+          "C'est émouvant."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que ce tableau est probablement un exercice, une étude ?",
+          "Léonard expérimentait de nouvelles techniques.",
+          "Il cherchait à capturer le mouvement des cheveux, la douceur de la peau.",
+          "Cette recherche fait partie de son génie."
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, Léonard était obsédé par la beauté et l'harmonie.",
+          "Ce portrait montre sa quête de la perfection.",
+          "Même inachevé, il révèle toute sa maîtrise.",
+          "C'est comme un poème visuel incomplet mais parfait."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est voir un maître au travail.",
+          "On découvre sa manière de penser, de construire une image.",
+          "Cette oeuvre est une fenêtre sur le processus créatif de Léonard.",
+          "C'est un privilège rare."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

@@ -1,0 +1,564 @@
+
+star.png
+size: 4096, 4096
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+star
+  rotate: false
+  xy: 1, 843
+  size: 599, 1468
+  orig: 1024, 1536
+  offset: 168, 30
+  index: -1
+star-blue
+  rotate: false
+  xy: 1, 2313
+  size: 1024, 1536
+  orig: 1024, 1536
+  offset: 0, 0
+  index: -1
+talk/star_00001_
+  rotate: false
+  xy: 1027, 3081
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00002_
+  rotate: false
+  xy: 1, 73
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00003_
+  rotate: false
+  xy: 1541, 3081
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00004_
+  rotate: false
+  xy: 2055, 3081
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00005_
+  rotate: false
+  xy: 2569, 3081
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00006_
+  rotate: false
+  xy: 3083, 3081
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00007_
+  rotate: false
+  xy: 1027, 2311
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00008_
+  rotate: false
+  xy: 1541, 2311
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00009_
+  rotate: false
+  xy: 2055, 2311
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00010_
+  rotate: false
+  xy: 2569, 2311
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00011_
+  rotate: false
+  xy: 3083, 2311
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00012_
+  rotate: false
+  xy: 1027, 1541
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00013_
+  rotate: false
+  xy: 1541, 1541
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00014_
+  rotate: false
+  xy: 2055, 1541
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00015_
+  rotate: false
+  xy: 2569, 1541
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00016_
+  rotate: false
+  xy: 3083, 1541
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00017_
+  rotate: false
+  xy: 1021, 771
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00018_
+  rotate: false
+  xy: 1535, 771
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00019_
+  rotate: false
+  xy: 2049, 771
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00020_
+  rotate: false
+  xy: 2563, 771
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00021_
+  rotate: false
+  xy: 3077, 771
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00024_
+  rotate: false
+  xy: 515, 3
+  size: 470, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00025_
+  rotate: false
+  xy: 3591, 771
+  size: 471, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00026_
+  rotate: false
+  xy: 3597, 3081
+  size: 473, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00027_
+  rotate: false
+  xy: 3597, 2311
+  size: 473, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00028_
+  rotate: false
+  xy: 987, 1
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00029_
+  rotate: false
+  xy: 1501, 1
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00030_
+  rotate: false
+  xy: 2015, 1
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00031_
+  rotate: false
+  xy: 3597, 1541
+  size: 472, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00032_
+  rotate: false
+  xy: 2529, 1
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00035_
+  rotate: false
+  xy: 3043, 1
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00036_
+  rotate: false
+  xy: 3557, 1
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00042_
+  rotate: false
+  xy: 602, 773
+  size: 417, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00045_
+  rotate: false
+  xy: 602, 1543
+  size: 423, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+
+star2.png
+size: 4096, 4096
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+talk/star_00022_
+  rotate: false
+  xy: 3599, 2311
+  size: 467, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00023_
+  rotate: false
+  xy: 3085, 1541
+  size: 468, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00033_
+  rotate: false
+  xy: 3599, 3081
+  size: 470, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00034_
+  rotate: false
+  xy: 2571, 771
+  size: 470, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00037_
+  rotate: false
+  xy: 2571, 1
+  size: 467, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00038_
+  rotate: false
+  xy: 3043, 771
+  size: 457, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00039_
+  rotate: false
+  xy: 3040, 1
+  size: 430, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00040_
+  rotate: false
+  xy: 1, 3081
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00044_
+  rotate: false
+  xy: 1, 2311
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00046_
+  rotate: false
+  xy: 3472, 1
+  size: 425, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00047_
+  rotate: false
+  xy: 3502, 771
+  size: 428, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00048_
+  rotate: false
+  xy: 515, 3081
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00049_
+  rotate: false
+  xy: 3555, 1541
+  size: 432, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00050_
+  rotate: false
+  xy: 1, 1541
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00051_
+  rotate: false
+  xy: 515, 2311
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00052_
+  rotate: false
+  xy: 1029, 3081
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00053_
+  rotate: false
+  xy: 1, 771
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00054_
+  rotate: false
+  xy: 515, 1541
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00055_
+  rotate: false
+  xy: 1029, 2311
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00056_
+  rotate: false
+  xy: 1543, 3081
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00057_
+  rotate: false
+  xy: 1, 1
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00058_
+  rotate: false
+  xy: 515, 771
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00059_
+  rotate: false
+  xy: 1029, 1541
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00060_
+  rotate: false
+  xy: 1543, 2311
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00061_
+  rotate: false
+  xy: 2057, 3081
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00062_
+  rotate: false
+  xy: 515, 1
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00063_
+  rotate: false
+  xy: 1029, 771
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00064_
+  rotate: false
+  xy: 1543, 1541
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00065_
+  rotate: false
+  xy: 2057, 2311
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00066_
+  rotate: false
+  xy: 2571, 3081
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00067_
+  rotate: false
+  xy: 1029, 1
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00068_
+  rotate: false
+  xy: 1543, 771
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00069_
+  rotate: false
+  xy: 2057, 1541
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00070_
+  rotate: false
+  xy: 2571, 2311
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00071_
+  rotate: false
+  xy: 3085, 3081
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00072_
+  rotate: false
+  xy: 1543, 1
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00073_
+  rotate: false
+  xy: 2057, 771
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00074_
+  rotate: false
+  xy: 2571, 1541
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00075_
+  rotate: false
+  xy: 3085, 2311
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00076_
+  rotate: false
+  xy: 2057, 1
+  size: 512, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+
+star3.png
+size: 1024, 1024
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+talk/star_00041_
+  rotate: false
+  xy: 420, 1
+  size: 416, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1
+talk/star_00043_
+  rotate: false
+  xy: 1, 1
+  size: 417, 768
+  orig: 512, 768
+  offset: 0, 0
+  index: -1

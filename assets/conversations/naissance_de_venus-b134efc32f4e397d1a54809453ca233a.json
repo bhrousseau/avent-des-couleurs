@@ -1,0 +1,107 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé La Naissance de Vénus de Sandro Botticelli.",
+          "Cette oeuvre de 1485 est un chef-d'oeuvre de la Renaissance italienne.",
+          "La déesse de l'amour naissant de la mer.",
+          "Bravo pour votre détermination !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret merveilleux...",
+          "Cette oeuvre a été créée pour la famille Médicis.",
+          "Ces mécènes aimaient l'art et la beauté.",
+          "Botticelli leur a offert ce qui est devenu un des plus beaux tableaux de l'histoire.",
+          "C'est magnifique."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez cette Vénus...",
+          "Elle se tient sur une coquille flottant sur l'eau.",
+          "Botticelli s'est inspiré de la mythologie grecque pour créer cette image parfaite.",
+          "Cette grâce, cette beauté idéale...",
+          "C'est l'apogée de la Renaissance.",
+          "C'est sublime !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Ces cheveux qui volent dans le vent...",
+          "Ils donnent toute la dynamique à la scène.",
+          "On sent le mouvement et la vie.",
+          "Botticelli a su capturer cette grâce éternelle.",
+          "C'est poétique."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que ce tableau a été perdu pendant des siècles ?",
+          "On pensait qu'il avait disparu.",
+          "Quand il a été redécouvert, c'est devenu une icône mondiale.",
+          "Sa beauté n'a pas vieilli.",
+          "C'est éternel !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, Botticelli utilisait des couleurs précieuses.",
+          "Ce bleu de lapis-lazuli, ces ors...",
+          "Ils coûtaient une fortune.",
+          "Mais pour créer cette beauté, il ne comptait pas.",
+          "Cette oeuvre est un investissement dans l'éternité.",
+          "C'est précieux."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est voir la naissance de la beauté idéale.",
+          "Botticelli a créé une image qui transcende le temps et l'espace.",
+          "Cette Vénus vit toujours dans nos coeurs.",
+          "C'est un trésor d'une valeur inestimable."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé Sur Blanc II de Wassily Kandinsky.",
+          "Cette oeuvre de 1923 fait partie de la période Bauhaus de l'artiste.",
+          "Une composition équilibrée entre géométrie et émotion.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous révéler quelque chose de passionnant...",
+          "Kandinsky a créé cette oeuvre pendant ses années d'enseignement au Bauhaus.",
+          "Il cherchait l'équilibre parfait entre la rigueur de la géométrie et la liberté de l'expression.",
+          "C'est le résultat de toute une recherche.",
+          "C'est fascinant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ce blanc...",
+          "Il n'est pas vide, il est porteur de sens.",
+          "Kandinsky utilisait le blanc comme une couleur à part entière.",
+          "C'est un espace de respiration et de silence.",
+          "Les formes colorées s'y posent comme des notes sur une partition.",
+          "C'est musical !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Kandinsky enseignait la théorie des couleurs au Bauhaus.",
+          "Il avait développé une science complète de la signification des couleurs et des formes.",
+          "Cette oeuvre est l'application de sa théorie.",
+          "C'est comme voir un cours magistral en peinture."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Kandinsky croyait que chaque forme et chaque couleur avait un effet sur notre âme ?",
+          "Le cercle était paix, le triangle était dynamisme, le rouge était passion...",
+          "Cette oeuvre est composée comme une symphonie d'émotions.",
+          "C'est profond !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, cette période Bauhaus était l'une des plus fécondes de Kandinsky.",
+          "Il a créé ses plus grandes oeuvres pendant ces années.",
+          "Cette composition montre un artiste au sommet de son art.",
+          "C'est l'aboutissement de toute une vie de recherche.",
+          "C'est magnifique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est comprendre comment Kandinsky a révolutionné l'art.",
+          "Il a créé un langage universel qui parle directement à notre âme.",
+          "Cette composition est un trésor de science et de poésie.",
+          "C'est précieux."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

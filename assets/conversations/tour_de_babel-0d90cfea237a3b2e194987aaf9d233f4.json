@@ -1,0 +1,103 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé La Tour de Babel de Pieter Brueghel l'Ancien.",
+          "Cette oeuvre de 1563 illustre le récit biblique de la tour de Babel.",
+          "Un chef-d'oeuvre du réalisme flamand.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret fascinant...",
+          "Brueghel a créé deux versions de ce tableau.",
+          "Il était obsédé par ce thème de l'orgueil humain.",
+          "Cette tour qui défie le ciel est une métaphore de l'ambition démesurée.",
+          "C'est profond."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ces détails...",
+          "Brueghel a représenté chaque étape de la construction.",
+          "Les ouvriers, les machines, tout est là.",
+          "Cette précision fait de l'oeuvre un document sur les techniques de construction de l'époque.",
+          "C'est remarquable !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Cette architecture s'inspire du Colisée de Rome.",
+          "Brueghel avait vu des ruines romaines lors de son voyage en Italie.",
+          "Il a transformé cette inspiration en une vision de la tour biblique.",
+          "C'est génial !"
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Brueghel était un humaniste ?",
+          "Il critiquait l'orgueil des puissants à travers ses oeuvres.",
+          "Cette tour symbolise la folie de l'ambition excessive.",
+          "C'est un message intemporel et profond.",
+          "C'est fascinant !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, ce tableau a influencé de nombreux artistes.",
+          "Son réalisme et sa complexité ont marqué l'histoire de l'art.",
+          "Brueghel a créé un langage visuel qui parle encore aujourd'hui.",
+          "C'est magnifique."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est découvrir toute la richesse de l'art flamand.",
+          "Brueghel nous raconte une histoire qui transcende les siècles.",
+          "Cette oeuvre est un trésor de narration et de beauté.",
+          "C'est précieux."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

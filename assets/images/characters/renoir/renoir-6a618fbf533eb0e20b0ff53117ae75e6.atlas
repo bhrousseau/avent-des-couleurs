@@ -1,0 +1,573 @@
+
+renoir.png
+size: 4096, 2048
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+default/renoir_00001_
+  rotate: false
+  xy: 1, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00002_
+  rotate: false
+  xy: 1, 1501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00003_
+  rotate: false
+  xy: 203, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00004_
+  rotate: false
+  xy: 1, 1251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00005_
+  rotate: false
+  xy: 203, 1501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00006_
+  rotate: false
+  xy: 405, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00007_
+  rotate: false
+  xy: 1, 1001
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00008_
+  rotate: false
+  xy: 203, 1251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00009_
+  rotate: false
+  xy: 405, 1501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00010_
+  rotate: false
+  xy: 607, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00011_
+  rotate: false
+  xy: 1, 751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00012_
+  rotate: false
+  xy: 203, 1001
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00013_
+  rotate: false
+  xy: 405, 1251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00014_
+  rotate: false
+  xy: 607, 1501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00015_
+  rotate: false
+  xy: 809, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00016_
+  rotate: false
+  xy: 1, 501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00017_
+  rotate: false
+  xy: 203, 751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00018_
+  rotate: false
+  xy: 405, 1001
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00019_
+  rotate: false
+  xy: 607, 1251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00020_
+  rotate: false
+  xy: 809, 1501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00021_
+  rotate: false
+  xy: 1011, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00022_
+  rotate: false
+  xy: 1, 251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00023_
+  rotate: false
+  xy: 203, 501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00024_
+  rotate: false
+  xy: 405, 751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00025_
+  rotate: false
+  xy: 607, 1001
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00026_
+  rotate: false
+  xy: 809, 1251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00027_
+  rotate: false
+  xy: 1011, 1501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00028_
+  rotate: false
+  xy: 1213, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00029_
+  rotate: false
+  xy: 1, 1
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00030_
+  rotate: false
+  xy: 203, 251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00031_
+  rotate: false
+  xy: 405, 501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00032_
+  rotate: false
+  xy: 607, 751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00033_
+  rotate: false
+  xy: 809, 1001
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00034_
+  rotate: false
+  xy: 1011, 1251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00035_
+  rotate: false
+  xy: 1213, 1501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00036_
+  rotate: false
+  xy: 1415, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00037_
+  rotate: false
+  xy: 203, 1
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00038_
+  rotate: false
+  xy: 405, 251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00039_
+  rotate: false
+  xy: 607, 501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00040_
+  rotate: false
+  xy: 809, 751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00041_
+  rotate: false
+  xy: 1011, 1001
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00042_
+  rotate: false
+  xy: 1213, 1251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00043_
+  rotate: false
+  xy: 1415, 1501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00044_
+  rotate: false
+  xy: 1617, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00045_
+  rotate: false
+  xy: 405, 1
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00046_
+  rotate: false
+  xy: 607, 251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00047_
+  rotate: false
+  xy: 809, 501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00048_
+  rotate: false
+  xy: 1011, 751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00049_
+  rotate: false
+  xy: 1213, 1001
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00050_
+  rotate: false
+  xy: 1415, 1251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00051_
+  rotate: false
+  xy: 1617, 1501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00052_
+  rotate: false
+  xy: 1819, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00053_
+  rotate: false
+  xy: 607, 1
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00054_
+  rotate: false
+  xy: 809, 251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00055_
+  rotate: false
+  xy: 1011, 501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00056_
+  rotate: false
+  xy: 1213, 751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00057_
+  rotate: false
+  xy: 1415, 1001
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00058_
+  rotate: false
+  xy: 1617, 1251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00059_
+  rotate: false
+  xy: 1819, 1501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00060_
+  rotate: false
+  xy: 2021, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00061_
+  rotate: false
+  xy: 809, 1
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00062_
+  rotate: false
+  xy: 1011, 251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00063_
+  rotate: false
+  xy: 1213, 501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00064_
+  rotate: false
+  xy: 1415, 751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00065_
+  rotate: false
+  xy: 1617, 1001
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00066_
+  rotate: false
+  xy: 1819, 1251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00067_
+  rotate: false
+  xy: 2021, 1501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00068_
+  rotate: false
+  xy: 2223, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00069_
+  rotate: false
+  xy: 1011, 1
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00070_
+  rotate: false
+  xy: 1213, 251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00071_
+  rotate: false
+  xy: 1415, 501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00072_
+  rotate: false
+  xy: 1617, 751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00073_
+  rotate: false
+  xy: 1819, 1001
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00074_
+  rotate: false
+  xy: 2021, 1251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00075_
+  rotate: false
+  xy: 2223, 1501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00076_
+  rotate: false
+  xy: 2425, 1751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00077_
+  rotate: false
+  xy: 1213, 1
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00078_
+  rotate: false
+  xy: 1415, 251
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00079_
+  rotate: false
+  xy: 1617, 501
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00080_
+  rotate: false
+  xy: 1819, 751
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+default/renoir_00081_
+  rotate: false
+  xy: 2021, 1001
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1

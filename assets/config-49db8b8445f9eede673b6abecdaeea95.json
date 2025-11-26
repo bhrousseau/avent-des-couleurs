@@ -1,0 +1,22 @@
+{
+  "test_mode": {
+    "enabled": false,
+    "day": 24,
+    "month": 11,
+    "year": 2025,
+    "unlocked": false,
+    "use_save": true
+  },
+  "game": {
+    "seed": 12345,
+    "calendar_mode": "month",
+    "sfx_volume": 0.5,
+    "month_mode": {
+      "month": 12,
+      "year": 2025
+    },
+    "year_mode": {
+      "year": 2025
+    }
+  }
+} 

@@ -1,0 +1,109 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé La Nuit Étoilée de Vincent van Gogh.",
+          "Cette oeuvre de 1889 a été peinte depuis la fenêtre de sa chambre à l'asile de Saint-Rémy.",
+          "Un chef-d'oeuvre qui bouleverse le coeur.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret émouvant...",
+          "Van Gogh a peint cette oeuvre pendant son internement.",
+          "Malgré la souffrance, il a créé ce qui est devenu l'un des tableaux les plus célèbres au monde.",
+          "C'est un témoignage de résilience et de génie.",
+          "C'est touchant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ce ciel...",
+          "Ces spirales, ces tourbillons !",
+          "Van Gogh a capturé le mouvement même des étoiles.",
+          "Il peignait ce qu'il ressentait plus que ce qu'il voyait.",
+          "Cette énergie vibre encore aujourd'hui.",
+          "C'est puissant !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Ce cyprès qui monte vers le ciel...",
+          "Il semble relier la terre aux étoiles.",
+          "Van Gogh aimait cette forme.",
+          "Elle apparaît dans plusieurs de ses oeuvres.",
+          "C'est comme un pont vers l'infini.",
+          "C'est poétique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Van Gogh considérait ce tableau comme un échec ?",
+          "Il l'a peint en plein jour, de mémoire.",
+          "Il n'était pas satisfait.",
+          "Et pourtant, c'est devenu une icône mondiale.",
+          "L'artiste ne voyait pas toujours la valeur de son oeuvre.",
+          "C'est ironique, non ?"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, ce village en bas...",
+          "Il n'existe pas vraiment.",
+          "Van Gogh l'a inventé pour équilibrer la composition.",
+          "C'est un mélange de souvenirs et d'imagination.",
+          "Cette liberté créative est remarquable.",
+          "C'est génial !"
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est sentir la force créatrice de Van Gogh.",
+          "Malgré les épreuves, il a transformé sa souffrance en beauté.",
+          "Cette Nuit Étoilée illumine encore nos coeurs aujourd'hui.",
+          "C'est un trésor d'humanité et de génie."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

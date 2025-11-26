@@ -1,0 +1,104 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé Marie-Thérèse de Pablo Picasso.",
+          "Cette oeuvre de 1923 représente Marie-Thérèse Walter, la muse de l'artiste.",
+          "Un portrait vibrant de l'amour et de la passion.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret émouvant...",
+          "Picasso a rencontré Marie-Thérèse quand elle avait seulement 17 ans.",
+          "Elle est devenue sa muse et son amante.",
+          "Ce portrait respire l'amour et la passion.",
+          "C'est touchant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ces couleurs...",
+          "Elles explosent de joie et de vie.",
+          "Picasso utilisait les couleurs vives pour exprimer ses émotions.",
+          "Ce bleu, ce jaune, ce rouge...",
+          "Tout chante l'amour et le bonheur.",
+          "C'est magnifique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Ce visage si caractéristique...",
+          "Picasso a créé un style unique pour représenter Marie-Thérèse.",
+          "Ces courbes, ces volumes, c'est sa signature.",
+          "On reconnaît immédiatement sa muse.",
+          "C'est génial !"
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Picasso a peint de nombreux portraits de Marie-Thérèse ?",
+          "Elle était sa source d'inspiration pendant des années.",
+          "Chaque tableau révèle une facette différente de leur relation.",
+          "C'est fascinant !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, ce portrait fait partie d'une période particulièrement féconde de Picasso.",
+          "L'amour le rendait particulièrement créatif.",
+          "Cette oeuvre est le témoignage d'un moment heureux de sa vie.",
+          "C'est précieux."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est voir l'amour transformé en art.",
+          "Picasso a capturé toute la beauté et la jeunesse de sa muse.",
+          "Cette oeuvre est un trésor d'émotion et de couleur.",
+          "C'est magnifique !"
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé Femmes de Tahiti de Paul Gauguin.",
+          "Cette oeuvre de 1899 a été peinte pendant son séjour à Tahiti.",
+          "Un hommage vibrant à la beauté polynésienne.",
+          "Bravo pour votre détermination !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret fascinant...",
+          "Gauguin a quitté la France pour chercher un paradis perdu.",
+          "Tahiti était son éden.",
+          "Ces femmes représentent l'idéal de beauté et de simplicité qu'il cherchait.",
+          "C'est émouvant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ces couleurs...",
+          "Elles explosent de chaleur et de vie.",
+          "Gauguin utilisait des couleurs qu'on ne trouve pas en Europe.",
+          "Ce rouge, ce jaune, ce vert...",
+          "Ils chantent la beauté des tropiques.",
+          "C'est magnifique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Ces poses si naturelles...",
+          "Gauguin peignait les Tahitiennes avec respect et admiration.",
+          "Il voulait capturer leur grâce et leur dignité.",
+          "Cette oeuvre respire la paix et la sérénité.",
+          "C'est poétique."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Gauguin a créé de nombreuses oeuvres sur Tahiti ?",
+          "Il était obsédé par ce paradis qu'il avait trouvé.",
+          "Ces femmes sont devenues le symbole de sa quête de l'absolu.",
+          "C'est fascinant !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, Gauguin cherchait à s'éloigner de la civilisation occidentale.",
+          "Il voulait retrouver un monde plus authentique.",
+          "Ces femmes incarnent cet idéal.",
+          "C'est un rêve de paradis terrestre.",
+          "C'est profond."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est entrer dans le rêve de Gauguin.",
+          "Il nous transporte dans un monde de beauté et d'harmonie.",
+          "Cette oeuvre est un trésor de couleur et de poésie.",
+          "C'est précieux."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

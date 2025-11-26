@@ -1,0 +1,101 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé Les joueurs de cartes de Paul Cézanne.",
+          "Cette oeuvre de 1895 fait partie d'une série sur ce thème.",
+          "Un chef-d'oeuvre du post-impressionnisme.",
+          "Bravo pour votre persévérance !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret merveilleux...",
+          "Cézanne a créé plusieurs versions de cette scène.",
+          "Il était fasciné par la simplicité et la dignité des paysans.",
+          "Ces joueurs de cartes représentent la vie quotidienne avec une grande noblesse.",
+          "C'est touchant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez cette composition...",
+          "Cézanne a organisé l'espace avec une géométrie rigoureuse.",
+          "Les personnages forment une pyramide stable et équilibrée.",
+          "Chaque élément a sa place dans cette harmonie.",
+          "C'est magistral."
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Ces couleurs terreuses...",
+          "Cézanne utilise une palette sobre et raffinée.",
+          "Les tons bruns, ocres et bleus créent une atmosphère intime.",
+          "C'est apaisant."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Cézanne a peint cette série dans sa maison d'Aix-en-Provence ?",
+          "Il a utilisé des modèles locaux pour créer ces scènes.",
+          "Cette oeuvre témoigne de son attachement à sa région natale.",
+          "C'est authentique."
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, cette oeuvre marque un tournant dans l'art de Cézanne.",
+          "Il explore la structure et la forme avec une approche nouvelle.",
+          "Ces joueurs de cartes annoncent le cubisme à venir.",
+          "C'est visionnaire."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est entrer dans un monde de simplicité et de profondeur.",
+          "Cézanne a créé un moment suspendu dans le temps.",
+          "Cette oeuvre est un trésor d'une richesse infinie."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

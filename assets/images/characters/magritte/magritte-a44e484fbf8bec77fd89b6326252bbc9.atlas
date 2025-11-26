@@ -1,0 +1,908 @@
+
+magritte.png
+size: 4096, 4096
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+default/magritte_00001_
+  rotate: false
+  xy: 1, 3473
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00002_
+  rotate: false
+  xy: 1, 3039
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00003_
+  rotate: false
+  xy: 331, 3473
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00004_
+  rotate: false
+  xy: 1, 2605
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00005_
+  rotate: false
+  xy: 331, 3039
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00006_
+  rotate: false
+  xy: 661, 3473
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00007_
+  rotate: false
+  xy: 1, 2171
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00008_
+  rotate: false
+  xy: 331, 2605
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00009_
+  rotate: false
+  xy: 661, 3039
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00010_
+  rotate: false
+  xy: 991, 3473
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00011_
+  rotate: false
+  xy: 1, 1737
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00012_
+  rotate: false
+  xy: 331, 2171
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00013_
+  rotate: false
+  xy: 661, 2605
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00014_
+  rotate: false
+  xy: 991, 3039
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00015_
+  rotate: false
+  xy: 1321, 3473
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00016_
+  rotate: false
+  xy: 1, 1303
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00017_
+  rotate: false
+  xy: 331, 1737
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00018_
+  rotate: false
+  xy: 661, 2171
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00019_
+  rotate: false
+  xy: 991, 2605
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00020_
+  rotate: false
+  xy: 1321, 3039
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00021_
+  rotate: false
+  xy: 1651, 3473
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00022_
+  rotate: false
+  xy: 1, 869
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00023_
+  rotate: false
+  xy: 331, 1303
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00024_
+  rotate: false
+  xy: 661, 1737
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00025_
+  rotate: false
+  xy: 991, 2171
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00026_
+  rotate: false
+  xy: 1321, 2605
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00027_
+  rotate: false
+  xy: 1651, 3039
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00028_
+  rotate: false
+  xy: 1981, 3473
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00029_
+  rotate: false
+  xy: 1, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00030_
+  rotate: false
+  xy: 331, 869
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00031_
+  rotate: false
+  xy: 661, 1303
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00032_
+  rotate: false
+  xy: 991, 1737
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00033_
+  rotate: false
+  xy: 1321, 2171
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00034_
+  rotate: false
+  xy: 1651, 2605
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00035_
+  rotate: false
+  xy: 1981, 3039
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00036_
+  rotate: false
+  xy: 2311, 3473
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00037_
+  rotate: false
+  xy: 1, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00038_
+  rotate: false
+  xy: 331, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00039_
+  rotate: false
+  xy: 661, 869
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00040_
+  rotate: false
+  xy: 991, 1303
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00041_
+  rotate: false
+  xy: 1321, 1737
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00042_
+  rotate: false
+  xy: 1651, 2171
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00043_
+  rotate: false
+  xy: 1981, 2605
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00044_
+  rotate: false
+  xy: 2311, 3039
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00045_
+  rotate: false
+  xy: 2641, 3473
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00046_
+  rotate: false
+  xy: 331, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00047_
+  rotate: false
+  xy: 661, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00048_
+  rotate: false
+  xy: 991, 869
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00049_
+  rotate: false
+  xy: 1321, 1303
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00050_
+  rotate: false
+  xy: 1651, 1737
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00051_
+  rotate: false
+  xy: 1981, 2171
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00052_
+  rotate: false
+  xy: 2311, 2605
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00053_
+  rotate: false
+  xy: 2641, 3039
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00054_
+  rotate: false
+  xy: 2971, 3473
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00055_
+  rotate: false
+  xy: 661, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00056_
+  rotate: false
+  xy: 991, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00057_
+  rotate: false
+  xy: 1321, 869
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00058_
+  rotate: false
+  xy: 1651, 1303
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00059_
+  rotate: false
+  xy: 1981, 1737
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00060_
+  rotate: false
+  xy: 2311, 2171
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00061_
+  rotate: false
+  xy: 2641, 2605
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00062_
+  rotate: false
+  xy: 2971, 3039
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00063_
+  rotate: false
+  xy: 3301, 3473
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00064_
+  rotate: false
+  xy: 991, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00065_
+  rotate: false
+  xy: 1321, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00066_
+  rotate: false
+  xy: 1651, 869
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00067_
+  rotate: false
+  xy: 1981, 1303
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00068_
+  rotate: false
+  xy: 2311, 1737
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00069_
+  rotate: false
+  xy: 2641, 2171
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00070_
+  rotate: false
+  xy: 2971, 2605
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00071_
+  rotate: false
+  xy: 3301, 3039
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00072_
+  rotate: false
+  xy: 3631, 3473
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00073_
+  rotate: false
+  xy: 1321, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00074_
+  rotate: false
+  xy: 1651, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00075_
+  rotate: false
+  xy: 1981, 869
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00076_
+  rotate: false
+  xy: 2311, 1303
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00077_
+  rotate: false
+  xy: 2641, 1737
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00078_
+  rotate: false
+  xy: 2971, 2171
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00079_
+  rotate: false
+  xy: 3301, 2605
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00080_
+  rotate: false
+  xy: 3631, 3039
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00081_
+  rotate: false
+  xy: 1651, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00082_
+  rotate: false
+  xy: 1981, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00083_
+  rotate: false
+  xy: 2311, 869
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00084_
+  rotate: false
+  xy: 2641, 1303
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00085_
+  rotate: false
+  xy: 2971, 1737
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00086_
+  rotate: false
+  xy: 3301, 2171
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00087_
+  rotate: false
+  xy: 3631, 2605
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00088_
+  rotate: false
+  xy: 1981, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00089_
+  rotate: false
+  xy: 2311, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00090_
+  rotate: false
+  xy: 2641, 869
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00091_
+  rotate: false
+  xy: 2971, 1303
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00092_
+  rotate: false
+  xy: 3301, 1737
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00093_
+  rotate: false
+  xy: 3631, 2171
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00094_
+  rotate: false
+  xy: 2311, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00095_
+  rotate: false
+  xy: 2641, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00096_
+  rotate: false
+  xy: 2971, 869
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00097_
+  rotate: false
+  xy: 3301, 1303
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00098_
+  rotate: false
+  xy: 3631, 1737
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00099_
+  rotate: false
+  xy: 2641, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00100_
+  rotate: false
+  xy: 2971, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00101_
+  rotate: false
+  xy: 3301, 869
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00102_
+  rotate: false
+  xy: 3631, 1303
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00103_
+  rotate: false
+  xy: 2971, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00104_
+  rotate: false
+  xy: 3301, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00105_
+  rotate: false
+  xy: 3631, 869
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00106_
+  rotate: false
+  xy: 3301, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00107_
+  rotate: false
+  xy: 3631, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00108_
+  rotate: false
+  xy: 3631, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+
+magritte2.png
+size: 4096, 1024
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+default/magritte_00109_
+  rotate: false
+  xy: 1, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00110_
+  rotate: false
+  xy: 1, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00111_
+  rotate: false
+  xy: 331, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00112_
+  rotate: false
+  xy: 331, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00113_
+  rotate: false
+  xy: 661, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00114_
+  rotate: false
+  xy: 661, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00115_
+  rotate: false
+  xy: 991, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00116_
+  rotate: false
+  xy: 991, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00117_
+  rotate: false
+  xy: 1321, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00118_
+  rotate: false
+  xy: 1321, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00119_
+  rotate: false
+  xy: 1651, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00120_
+  rotate: false
+  xy: 1651, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00121_
+  rotate: false
+  xy: 1981, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00122_
+  rotate: false
+  xy: 1981, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00123_
+  rotate: false
+  xy: 2311, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00124_
+  rotate: false
+  xy: 2311, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00125_
+  rotate: false
+  xy: 2641, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00126_
+  rotate: false
+  xy: 2641, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00127_
+  rotate: false
+  xy: 2971, 435
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1
+default/magritte_00128_
+  rotate: false
+  xy: 2971, 1
+  size: 328, 432
+  orig: 328, 432
+  offset: 0, 0
+  index: -1

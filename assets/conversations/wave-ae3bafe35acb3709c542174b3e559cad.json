@@ -1,0 +1,106 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé La Grande vague de Kanagawa de Katsushika Hokusai.",
+          "Cette estampe de 1831 est la première de la série Trente-six vues du mont Fuji.",
+          "Un chef-d'oeuvre de l'art japonais.",
+          "Bravo pour votre détermination !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret fascinant...",
+          "Cette estampe a révolutionné l'art occidental.",
+          "Quand elle est arrivée en Europe, elle a inspiré les impressionnistes.",
+          "Van Gogh, Monet...",
+          "tous l'admiraient.",
+          "C'est historique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez cette vague...",
+          "Elle semble prête à s'écraser sur les bateaux.",
+          "Hokusai a capturé un instant de tension maximale.",
+          "C'est comme un instantané avant la catastrophe.",
+          "Cette énergie est extraordinaire.",
+          "C'est puissant !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Ce mont Fuji au loin...",
+          "Il semble si petit face à la vague.",
+          "Hokusai joue avec les proportions pour créer cet effet dramatique.",
+          "La nature semble écraser l'oeuvre de l'homme.",
+          "C'est poétique."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Hokusai a créé cette estampe à 70 ans ?",
+          "Il était au sommet de son art.",
+          "Cette oeuvre est le résultat de toute une vie de pratique.",
+          "On sent la maîtrise absolue de chaque trait.",
+          "C'est admirable."
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, cette estampe fait partie d'une série sur le mont Fuji.",
+          "Hokusai voulait représenter la montagne sacrée sous tous les angles.",
+          "Cette vague n'est qu'une des nombreuses vues.",
+          "C'est un projet gigantesque et ambitieux.",
+          "C'est magnifique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est découvrir l'un des chefs-d'oeuvre les plus influents de l'histoire de l'art.",
+          "Hokusai a créé une image qui transcende les cultures et les époques.",
+          "Cette estampe est un trésor d'une valeur inestimable."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

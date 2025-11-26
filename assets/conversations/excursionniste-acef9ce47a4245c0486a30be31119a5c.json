@@ -1,0 +1,103 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé L'Excursionniste de Pierre-Auguste Renoir.",
+          "Cette oeuvre de 1888 capture un moment de promenade en nature.",
+          "Un chef-d'oeuvre de douceur et de sérénité.",
+          "Bravo pour votre détermination !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret charmant...",
+          "Renoir aimait peindre les gens dans leur vie quotidienne.",
+          "Cet excursionniste représente peut-être un ami ou un inconnu rencontré sur un chemin.",
+          "Il y a dans ce portrait une simplicité touchante.",
+          "C'est émouvant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez cette lumière...",
+          "Elle filtre à travers les arbres.",
+          "Renoir capturait ces jeux d'ombre et de lumière avec une maîtrise remarquable.",
+          "Cette atmosphère enveloppe le personnage d'une douceur particulière.",
+          "C'est magnifique !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Cette sérénité qui émane du tableau...",
+          "L'homme semble profiter simplement de sa promenade.",
+          "Renoir peignait le bonheur dans les choses simples.",
+          "Cette oeuvre respire la paix et la contemplation.",
+          "C'est poétique."
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Renoir peignait souvent en plein air ?",
+          "Il emportait son matériel dans la nature pour capturer la lumière naturelle.",
+          "Cette pratique était révolutionnaire à l'époque.",
+          "C'est audacieux !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, cette période était particulièrement féconde pour Renoir.",
+          "Il développait son style et sa technique.",
+          "Cette oeuvre montre un artiste au sommet de son art.",
+          "On sent toute sa maîtrise.",
+          "C'est admirable."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est partager un moment de grâce avec Renoir.",
+          "Il nous invite à prendre le temps de contempler la beauté simple de la nature.",
+          "Cette oeuvre est un trésor de paix et de sérénité."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}

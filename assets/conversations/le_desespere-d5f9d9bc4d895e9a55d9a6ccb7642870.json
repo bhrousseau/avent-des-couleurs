@@ -1,0 +1,107 @@
+{
+  "victory": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": true,
+    "animations": {
+      "start": "clap",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Félicitations !",
+          "Vous avez retrouvé Le Désespéré de Gustave Courbet.",
+          "Cet autoportrait de 1843-1845 est un chef-d'oeuvre du réalisme.",
+          "Une expression d'intensité émotionnelle.",
+          "Bravo pour votre détermination !"
+        ]
+      }
+    ]
+  },
+  "anecdotes": {
+    "character": "master",
+    "position": "left",
+    "autoAdvance": false,
+    "animations": {
+      "start": "talk start",
+      "loop": [
+        "talk 1",
+        "talk 2"
+      ],
+      "end": {
+        "name": "talk start",
+        "reverse": true,
+        "startFrame": 20
+      }
+    },
+    "dialogues": [
+      {
+        "phrases": [
+          "Je vais vous confier un secret émouvant...",
+          "Courbet s'est représenté dans un moment de détresse profonde.",
+          "Cet autoportrait n'est pas une simple pose.",
+          "Il révèle les tourments intérieurs de l'artiste.",
+          "C'est intense.",
+          "C'est poignant."
+        ]
+      },
+      {
+        "phrases": [
+          "Regardez ces yeux...",
+          "Ils expriment une angoisse et une intensité extraordinaires.",
+          "Courbet n'a pas cherché à embellir.",
+          "Il a peint la vérité de son émotion.",
+          "Cette authenticité est bouleversante.",
+          "C'est puissant !"
+        ]
+      },
+      {
+        "phrases": [
+          "Ce que j'adore...",
+          "Ce réalisme brut...",
+          "Courbet refusait l'idéalisation.",
+          "Il peignait ce qu'il voyait, ce qu'il ressentait, sans fard.",
+          "Cette honnêteté révolutionnait l'art de son époque.",
+          "C'est audacieux.",
+          "C'est remarquable !"
+        ]
+      },
+      {
+        "phrases": [
+          "Oh, saviez-vous que Courbet était un provocateur ?",
+          "Il défiait les conventions artistiques de son temps.",
+          "Ce portrait ne correspondait pas aux canons de la beauté classique.",
+          "Mais il était d'une vérité et d'une force extraordinaires.",
+          "C'est révolutionnaire !"
+        ]
+      },
+      {
+        "phrases": [
+          "Vous savez, cette oeuvre annonce tout le réalisme de Courbet.",
+          "Il allait peindre la vie telle qu'elle est, sans idéalisation.",
+          "Ce portrait est comme un manifeste de cette nouvelle esthétique.",
+          "C'est historique."
+        ]
+      },
+      {
+        "phrases": [
+          "Grâce à vous, je peux vous dire :",
+          "contempler cette oeuvre c'est rencontrer un artiste dans toute son authenticité.",
+          "Courbet nous montre que l'art peut exprimer les émotions les plus profondes.",
+          "Cette oeuvre est un trésor de vérité et d'émotion.",
+          "C'est précieux."
+        ]
+      }
+    ],
+    "loop": true
+  }
+}
